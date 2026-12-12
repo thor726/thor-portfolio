@@ -7,7 +7,7 @@
 <meta name="description" content="Portofolio thor: aplikasi web, bot Discord, panel server, Linux, dan jaringan MikroTik.">
 <link rel="canonical" href="https://me.thoragent.web.id/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#100f0a">
+<meta name="theme-color" content="#fcfcfa">
 <meta property="og:type" content="website">
 <meta property="og:title" content="thor | Web, Server, dan Jaringan">
 <meta property="og:description" content="Project web, bot Discord, toko digital, dan AI agent, beserta server Linux dan jaringan MikroTik yang saya kelola.">
@@ -15,327 +15,233 @@
 <meta property="og:image" content="https://me.thoragent.web.id/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{color-scheme:dark;--bg:#100f0a;--card:#1a1811;--card2:#211e14;--ink:#f5f0e1;
---mut:#c9c0a8;--amber:#f2b84b;--line:#37321f;--paper:#f2ead9;--dark:#1b180f}
-*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
-a{color:var(--amber);text-underline-offset:4px;transition:color .16s,background .16s}
-a:hover{color:var(--ink)}::selection{background:var(--amber);color:var(--dark)}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
-.wrap{width:min(76rem,100% - 2.5rem);margin:auto;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
-.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;
-background:var(--amber);color:var(--dark);padding:12px 16px;font-weight:800}
-.mono,.eyebrow,.tag,.cap{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-.eyebrow{color:var(--amber);font-size:13px;font-weight:700;letter-spacing:.12em;
-text-transform:uppercase;margin:0}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
-.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 18px}
-.logo{color:var(--ink);font-size:26px;font-weight:850;letter-spacing:-.05em;text-decoration:none;
-min-height:56px;display:flex;align-items:center}
-.logo b,h1 span{color:var(--amber)}
-nav{display:flex;flex-wrap:wrap}
-nav a{color:var(--mut);font-weight:700;text-decoration:none;min-height:48px;
-display:flex;align-items:center;padding:0 10px;border-bottom:3px solid transparent}
-nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);border-color:var(--amber)}
-.hero{display:grid;gap:44px;padding:56px 0 72px;
-background-image:linear-gradient(#ffffff08 1px,transparent 1px),
-linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:56px 56px}
-h1{font-size:clamp(5rem,21vw,14rem);line-height:.82;letter-spacing:-.07em;margin:22px 0 30px;font-weight:850}
-.lead{font-size:clamp(1.45rem,3vw,2.15rem);line-height:1.35;letter-spacing:-.02em;
-max-width:26ch;margin:0;text-wrap:balance}
-.note{color:var(--mut);max-width:52ch;margin:20px 0 0}
-.actions{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:30px}
-.btn{background:var(--amber);color:var(--dark);padding:12px 22px;border-radius:99px;
-text-decoration:none;font-weight:850;min-height:48px;display:inline-flex;align-items:center}
-.btn:hover{color:var(--dark);background:#ffc966}
-.plain{min-height:48px;display:flex;align-items:center;font-weight:800}
-.proof{background:var(--amber);color:var(--dark);border-radius:18px;padding:26px;align-self:end;max-width:36rem;width:100%}
-.proof h2{font-size:15px;margin:0;font-family:ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
-.proof ul{list-style:none;margin:14px 0 4px;padding:0}
-.proof li{border-top:1px solid #1b180f55;padding:6px 0}
-.proof a{color:var(--dark);min-height:44px;display:flex;align-items:center;
-justify-content:space-between;gap:14px;font-weight:850;font-size:19px;text-decoration:none}
-.proof a:hover{text-decoration:underline}
-.proof small{display:block;font-size:13.5px;font-weight:650}
-.proof p{margin:14px 0 0;font-size:15px;line-height:1.5}
-.dot{width:10px;height:10px;border-radius:50%;background:#6b5a2a;flex:none}
-.dot.on{background:#14532d}.dot.off{background:#7f1d1d}
-section{padding:76px 0;scroll-margin-top:64px}
-.sec{border-top:1px solid var(--line)}
-h2.big{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.02;letter-spacing:-.045em;margin:14px 0;text-wrap:balance}
-.sub{color:var(--mut);max-width:60ch;margin:0 0 42px;font-size:18px}
-.bento{display:grid;gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;
-padding:clamp(22px,3.5vw,34px);display:flex;flex-direction:column;min-width:0}
-.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 14px;align-items:center}
-.tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.pill{border:1px solid var(--line);border-radius:99px;padding:3px 11px}
-.card h3{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.05;letter-spacing:-.04em;margin:22px 0 12px}
-.card p{color:var(--mut);margin:0 0 14px;max-width:58ch}
-.card p strong{color:var(--ink)}
-.visual{background:var(--bg);border:1px solid var(--line);border-radius:14px;
-padding:18px;margin:14px 0 8px;overflow:hidden}
-.cap{font-size:12px;color:var(--mut);margin:0 0 16px!important}
-.foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);
-display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
-.tech{font-family:ui-monospace,monospace;font-size:13px;color:var(--mut)}
-.foot a{min-height:44px;display:flex;align-items:center;font-weight:850}
-.cek{font-size:13.5px;color:var(--mut)}
-/* ilustrasi panel Thor Cloud */
-.mock{border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13px}
-.mock-top{display:flex;gap:6px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--card2)}
-.mock-top i{width:9px;height:9px;border-radius:50%;background:#4a442c}
-.mock-top span{margin-left:8px;color:var(--mut);font-family:ui-monospace,monospace;font-size:12px}
-.mock-body{display:grid;grid-template-columns:86px minmax(0,1fr);min-height:168px}
-.side{border-right:1px solid var(--line);padding:14px 12px;display:grid;gap:11px;align-content:start;color:var(--mut)}
-.side b{color:var(--amber)}
-.rows{min-width:0;padding:14px;display:grid;gap:10px;align-content:start}
-.row{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:8px;padding:9px 12px}
-.row i{min-width:0;height:8px;border-radius:4px;background:#4a442c;flex:1}
-.row i.short{flex:.45}.row span{font-family:ui-monospace,monospace;font-size:12px;color:var(--mut)}
-.row .deploy{background:var(--amber);color:var(--dark);font-weight:850;border-radius:7px;padding:3px 12px}
-.visual img{display:block;width:100%;height:auto;border-radius:8px}
-.visual svg{display:block;width:100%;height:auto}
-/* bagian terang: sistem */
-.light{background:var(--paper);color:var(--dark)}
-.light .eyebrow{color:#7a5200}.light .sub,.light p{color:#4d4632}
-.light a{color:#7a5200}
-.map{display:grid;gap:12px;margin:8px 0 10px}
-.map-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
-.box{flex:1 1 130px;border:1.5px solid #b8ab8a;border-radius:12px;padding:16px;background:#f8f2e2}
-.box b{display:block;font-size:18px}.box span{font-size:14px;color:#4d4632}
-.map .arrow{align-self:center;color:#7a5200}
-.layer{border-radius:12px;padding:15px 18px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
-.layer b{font-size:18px}.layer span{font-size:15px}
-.linux{background:var(--dark);color:var(--paper)}.linux span{color:#c9c0a8}
-.mikro{background:var(--amber);color:var(--dark)}
-.cols{display:grid;gap:26px;margin-top:38px}
-.cols h3{margin:0 0 8px;font-size:22px;letter-spacing:-.02em}
-.cols p{margin:0;max-width:56ch}
-/* GitHub */
-.gh-head{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:end;justify-content:space-between}
-.total{font-size:clamp(3.4rem,9vw,6.5rem);line-height:.95;font-weight:850;letter-spacing:-.05em}
-.total small{display:block;font-size:16px;letter-spacing:0;font-weight:650;color:var(--mut);margin-top:8px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px);margin-top:34px}
-.graph{overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+:root{color-scheme:light;--bg:#fcfcfa;--ink:#20201d;--mut:#656258;
+--line:#ded9cd;--aksen:#a64b12;--hijau:#177245}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:break-word}
+a{color:var(--aksen);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+::selection{background:#f0d9b8}
+:focus-visible{outline:3px solid var(--aksen);outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:9;background:var(--ink);color:#fff;padding:12px 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.page{display:grid;grid-template-columns:205px minmax(0,1fr);gap:70px;
+width:min(1120px,100% - 48px);margin:auto;
+padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+header{position:sticky;top:0;align-self:start;padding:52px 0 32px}
+.nama{font-family:Georgia,"Times New Roman",serif;font-size:34px;
+font-weight:500;color:var(--ink);text-decoration:none}
+.nama b{color:var(--aksen)}
+.kerja{color:var(--mut);font-size:14px;line-height:1.55;margin:8px 0 34px}
+nav a{display:flex;align-items:center;min-height:44px;color:var(--ink);
+text-decoration:none;border-top:1px solid var(--line)}
+nav a:last-child{border-bottom:1px solid var(--line)}
+nav a[aria-current]{color:var(--aksen);font-weight:700}
+.samping{font-size:14px;color:var(--mut);margin-top:28px}
+.samping a{display:inline-flex;min-height:44px;align-items:center}
+main{min-width:0;max-width:790px;padding:52px 0 72px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.015em}
+h1{font-size:44px;line-height:1.12;margin:0 0 22px}
+h2{font-size:31px;line-height:1.2;margin:0 0 14px}
+h3{font-size:21px;line-height:1.3;margin:0 0 8px}
+p{margin:0 0 14px}
+.intro{font-size:19px;line-height:1.65}
+.intro p{max-width:62ch}
+section{border-top:1px solid var(--ink);margin-top:68px;padding-top:26px;
+scroll-margin-top:24px}
+.mut,.cek{color:var(--mut)}
+.meta,.tech,figcaption,time,.tanggal{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+font-size:12.5px;color:var(--mut)}
+.jalan{margin-top:38px}
+.jalan h2{font-family:system-ui,sans-serif;font-size:15px;font-weight:700;
+letter-spacing:.06em;text-transform:uppercase}
+.jalan ul,.acts{list-style:none;margin:0;padding:0}
+.jalan li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;
+align-items:baseline;border-top:1px solid var(--line);padding:13px 0}
+.jalan li:last-child{border-bottom:1px solid var(--line)}
+.jalan small{display:block;color:var(--mut);font-size:14px}
+.cek{font-size:13px;text-align:right}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;
+background:#bbb4a4;margin-right:7px}
+.dot.on{background:var(--hijau)}.dot.off{background:#b3261e}
+.entry{margin:48px 0 0}
+.entry:first-of-type{margin-top:34px}
+.entry p{max-width:64ch}
+.kepala{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;
+justify-content:space-between}
+figure{margin:20px 0 8px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+figcaption{margin-top:8px}
+.sempit{width:84%}
+.kaki{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;
+align-items:center;margin-top:16px}
+.kaki a{display:inline-flex;min-height:44px;align-items:center;font-weight:650}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 24px;margin:24px 0}
+dt{font-weight:700;border-top:1px solid var(--line);padding:14px 0}
+dd{margin:0;border-top:1px solid var(--line);padding:14px 0;color:#3d3c37}
+.total small{font-size:14px;font-weight:400;color:var(--mut);margin-left:8px}
+.panel{margin-top:18px}
+.graph{overflow-x:auto;padding:14px 0 8px;-webkit-overflow-scrolling:touch}
 .graph svg{display:block;min-width:760px;width:100%;height:auto}
-.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--mut);font-size:13px;margin-top:10px}
-.legend i{width:12px;height:12px;border-radius:3px}
-.gh-grid{display:grid;gap:18px;margin-top:18px}
-.repo{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;min-width:0}
-.repo h4{margin:0 0 8px;font-size:19px;overflow-wrap:anywhere}
-.repo h4 a{min-height:44px;display:flex;align-items:center}
-.repo p{color:var(--mut);margin:0 0 14px;font-size:15.5px}
-.acts{list-style:none;margin:0;padding:0}
-.acts li{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:space-between;
-border-top:1px solid var(--line);padding:11px 0}
-.acts time{color:var(--mut);font-size:14.5px}
-h3.mid{font-size:26px;letter-spacing:-.03em;margin:44px 0 6px}
-.mut{color:var(--mut)}
-.notes{display:grid;gap:30px}
-.notes h3{margin:0 0 8px;font-size:22px}
-.notes p{color:var(--mut);margin:0;max-width:58ch}
-.notes div{border-top:3px solid var(--amber);padding-top:18px}
-.closing{padding:84px 0}
-.closing p{color:var(--mut);max-width:54ch;font-size:18px}
-footer{border-top:1px solid var(--line);padding:36px 0 calc(46px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;
-gap:14px 28px;justify-content:space-between;align-items:center;color:var(--mut)}
-footer strong{color:var(--ink);font-size:28px;letter-spacing:-.05em}
-footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:800}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media(min-width:44rem){.cols,.notes{grid-template-columns:1fr 1fr}
-.gh-grid{grid-template-columns:1fr 1fr}.hero{padding:76px 0 92px}
-.bento{grid-template-columns:1fr 1fr}.cloud,.agent{grid-column:span 2}}
-@media(min-width:62rem){.hero{grid-template-columns:minmax(0,1.55fr) minmax(300px,.75fr)}
-.proof{max-width:none}.notes{grid-template-columns:1.2fr 1fr 1fr}}
-@media(min-width:68rem){
-.bento{grid-template-columns:repeat(12,1fr)}
-.cloud{grid-column:span 7}.chronos{grid-column:span 5}
-.market{grid-column:span 5}.agent{grid-column:span 7}}
-@media(max-height:30rem) and (orientation:landscape){.hero{padding:34px 0 44px}
-h1{font-size:clamp(4.5rem,18vh,7rem)}section{padding:48px 0}}
-@media(max-width:30rem){header{position:static}.bar{gap:2px 8px}.logo{font-size:22px}nav a{padding:0 5px;font-size:14.5px}.wrap{width:calc(100% - 2rem)}
-.card,.panel{padding:20px}.proof{padding:22px}.mock-body{grid-template-columns:70px minmax(0,1fr)}
-section{padding:58px 0}.map .arrow{display:none}}
-@media(max-width:44rem){.map .arrow{display:none}.box{flex:1 1 40%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;
+font-size:12.5px;color:var(--mut)}
+.legend i{width:11px;height:11px;border-radius:2px}
+.mid{margin-top:44px}
+.repo{border-top:1px solid var(--line);padding:18px 0}
+.repo h4{font-size:18px;margin:0 0 5px}
+.repo p{color:#3d3c37;margin-bottom:7px;max-width:66ch}
+.acts li{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;
+border-top:1px solid var(--line);padding:13px 0}
+.catatan{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 26px;
+border-top:1px solid var(--line);padding:20px 0}
+.catatan p{max-width:62ch;margin:0}
+footer{border-top:1px solid var(--ink);margin-top:68px;padding:22px 0 8px;
+display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;
+color:var(--mut);font-size:14px}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:840px){
+.page{display:block;width:min(720px,100% - 40px)}
+header{position:static;padding:28px 0 18px;border-bottom:1px solid var(--ink)}
+.kerja{margin-bottom:16px}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}
+nav a,nav a:last-child{border:0}
+.samping{margin-top:4px}
+main{padding:38px 0 60px}
+}
+@media(max-width:540px){
+.page{width:calc(100% - 32px)}
+h1{font-size:37px}h2{font-size:28px}
+.intro{font-size:18px}
+.sempit{width:100%}
+dl,.catatan{grid-template-columns:1fr}
+dt{padding-bottom:2px}dd{border-top:0;padding-top:2px}
+.jalan li{grid-template-columns:1fr}
+.cek{text-align:left}
+section{margin-top:54px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#isi">Lewati ke isi</a>
-<header><div class="wrap bar">
-<a class="logo" href="#">thor<b>.</b></a>
+<div class="page">
+<header>
+<a class="nama" href="#">thor<b>.</b></a>
+<p class="kerja">Web, bot Discord, server Linux, dan jaringan MikroTik.</p>
 <nav aria-label="Navigasi utama">
-<a href="#project">Project</a><a href="#sistem">Sistem</a>
-<a href="#github">GitHub</a><a href="#catatan">Catatan</a></nav>
-</div></header>
+<a href="#project">Project</a>
+<a href="#sistem">Server dan jaringan</a>
+<a href="#github">GitHub</a>
+<a href="#catatan">Catatan</a>
+</nav>
+<p class="samping"><a href="https://github.com/thor726">github.com/thor726</a></p>
+</header>
 <main id="isi">
-
-<div class="wrap hero">
-<div>
-<p class="eyebrow">Pengembangan web dan infrastruktur</p>
-<h1>thor<span>.</span></h1>
-<p class="lead">Saya mengembangkan aplikasi web, bot Discord, dan panel server, serta mengelola server Linux dan jaringan MikroTik yang digunakan untuk menjalankannya.</p>
-<p class="note">Project di halaman ini dirancang agar ringan dan dapat dikelola dari desktop maupun ponsel.</p>
-<div class="actions"><a class="btn" href="#project">Lihat project</a>
-<a class="plain" href="https://github.com/thor726">GitHub thor726</a></div>
+<div class="intro">
+<h1>Saya thor.</h1>
+<p>Saya mengembangkan aplikasi web, bot Discord, dan panel server. Sebagian besar berjalan di server Linux yang saya kelola sendiri, dengan jaringan yang diatur melalui MikroTik.</p>
+<p>Halaman ini adalah daftar sistem yang masih saya rawat. Yang publik bisa dibuka langsung. Yang pribadi saya jelaskan fiturnya, tanpa membuka akses atau data internalnya.</p>
 </div>
-<aside class="proof" aria-label="Project publik">
-<h2>Project publik</h2>
+
+<div class="jalan">
+<h2>Yang sedang jalan</h2>
 <ul>
-<li><a href="https://botdc.thormarket.site"><span>CHRONOS<small data-cek="chronos">dashboard bot Discord</small></span><i class="dot" data-dot="chronos"></i></a></li>
-<li><a href="https://www.thormarket.site"><span>Thor Market<small data-cek="market">toko layanan digital</small></span><i class="dot" data-dot="market"></i></a></li>
-<li><a href="https://github.com/thor726"><span>GitHub<small>repositori publik</small></span></a></li>
-<li><a href="https://github.com/thor726/thor-portfolio"><span>Portofolio ini<small>kode sumber</small></span></a></li>
+<li><span><a href="https://botdc.thormarket.site">CHRONOS</a><small>Bot Discord dan dashboard web</small></span>
+<span class="cek"><i class="dot" data-dot="chronos"></i><span data-cek="chronos">status dicek server</span></span></li>
+<li><span><a href="https://www.thormarket.site">Thor Market</a><small>Toko layanan digital</small></span>
+<span class="cek"><i class="dot" data-dot="market"></i><span data-cek="market">status dicek server</span></span></li>
+<li><span>Thor Cloud<small>Panel untuk server pribadi</small></span>
+<span class="cek">pribadi</span></li>
+<li><span><a href="https://github.com/thor726/Thor-agent">Thor Agent</a><small>AI agent berbasis terminal</small></span>
+<span class="cek">repo publik</span></li>
 </ul>
-<p>Thor Cloud digunakan secara pribadi. Penjelasan fiturnya tersedia pada bagian project.</p>
-</aside>
 </div>
 
-<section class="sec" id="project" aria-labelledby="judul-project"><div class="wrap">
-<p class="eyebrow">01 / Project</p>
-<h2 class="big" id="judul-project">Project yang saya kembangkan</h2>
-<p class="sub">Dua layanan dapat diakses publik, satu project tersedia sebagai repositori publik, dan satu panel digunakan secara pribadi.</p>
-<div class="bento">
+<section id="project" aria-labelledby="judul-project">
+<h2 id="judul-project">Project</h2>
 
-<article class="card cloud">
-<div class="meta"><span class="eyebrow">Panel server</span><span class="tag pill">Pribadi</span></div>
-<h3>Thor Cloud</h3>
-<p><strong>Panel untuk mengelola aplikasi di server pribadi.</strong> Fiturnya meliputi deploy aplikasi, log, variabel lingkungan, dan database, dengan akses melalui desktop maupun ponsel.</p>
-<p>Panel ini memusatkan proses yang sebelumnya dilakukan di beberapa tempat. Database hanya dijalankan saat digunakan untuk menghemat memori server.</p>
-<div class="visual" aria-hidden="true"><div class="mock">
-<div class="mock-top"><i></i><i></i><i></i><span>thor cloud</span></div>
-<div class="mock-body">
-<div class="side"><b>Project</b><span>Database</span><span>Deploy</span><span>Log</span></div>
-<div class="rows">
-<div class="row"><span>web</span><i></i><span class="deploy">Deploy</span></div>
-<div class="row"><span>bot</span><i class="short"></i></div>
-<div class="row"><span>data</span><i></i></div>
-<div class="row"><span>.env</span><i class="short"></i></div>
-</div></div></div></div>
-<p class="cap">Ilustrasi antarmuka Thor Cloud.</p>
-<div class="foot"><span class="tech">Rust / Linux / systemd</span><span class="cek">Akses terbatas</span></div>
-</article>
-
-<article class="card chronos">
-<div class="meta"><span class="eyebrow">Bot Discord</span><span class="tag pill">Publik</span></div>
-<h3>CHRONOS</h3>
+<article class="entry">
+<div class="kepala"><h3>CHRONOS</h3><span class="meta">bot Discord / publik</span></div>
 <p>Bot Discord dengan dashboard web untuk mengelola tiket, verifikasi, pengumuman, self roles, giveaway, dan polling. Setiap server hanya dapat mengakses dan mengubah konfigurasinya sendiri.</p>
-<div class="visual"><img src="/chronos.jpg" width="960" height="455" loading="lazy" decoding="async"
- alt="Tangkapan layar halaman publik CHRONOS: bot Discord dengan tombol Add to Server"></div>
-<p class="cap">Halaman publik CHRONOS.</p>
+<figure><img src="/chronos.jpg" width="960" height="455" loading="lazy" decoding="async" alt="Tangkapan layar halaman publik CHRONOS: bot Discord dengan tombol Add to Server">
+<figcaption>Halaman publik CHRONOS, diambil dari situsnya langsung.</figcaption></figure>
 <p class="cek" data-cek="chronos"></p>
-<div class="foot"><span class="tech">discord.js · TypeScript · Node.js</span>
+<div class="kaki"><span class="tech">discord.js / TypeScript / Node.js</span>
 <a href="https://botdc.thormarket.site">Buka dashboard</a></div>
 </article>
 
-<article class="card market">
-<div class="meta"><span class="eyebrow">Toko</span><span class="tag pill">Publik</span></div>
-<h3>Thor Market</h3>
-<p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis.</p>
-<p>Antarmuka pembeli dipisahkan dari pengelolaan pesanan.</p>
-<div class="visual"><img src="/market.jpg" width="960" height="351" loading="lazy" decoding="async"
- alt="Tangkapan layar beranda Thor Market dengan tombol Lihat Toko dan Lacak Pesanan"></div>
-<p class="cap">Beranda Thor Market.</p>
+<article class="entry">
+<div class="kepala"><h3>Thor Cloud</h3><span class="meta">panel server / pribadi</span></div>
+<p>Panel ini saya buat karena pekerjaan server sebelumnya tersebar di beberapa tempat. Sekarang deploy, log, variabel lingkungan, dan database dikelola dari satu tempat, dari desktop maupun ponsel.</p>
+<dl>
+<dt>Deploy</dt><dd>Aplikasi web pribadi, dengan log build dan log jalan yang terpisah.</dd>
+<dt>Database</dt><dd>Hanya dijalankan saat digunakan, supaya memori server tidak habis untuk layanan yang menganggur.</dd>
+<dt>Akses</dt><dd>Di belakang login. Tangkapan layarnya tidak saya tampilkan di halaman publik.</dd>
+</dl>
+<div class="kaki"><span class="tech">Rust / Linux / systemd</span><span class="cek">akses terbatas</span></div>
+</article>
+
+<article class="entry">
+<div class="kepala"><h3>Thor Market</h3><span class="meta">toko / publik</span></div>
+<p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis. Antarmuka pembeli dipisahkan dari pengelolaan pesanan.</p>
+<figure class="sempit"><img src="/market.jpg" width="960" height="351" loading="lazy" decoding="async" alt="Tangkapan layar beranda Thor Market dengan tombol Lihat Toko dan Lacak Pesanan">
+<figcaption>Beranda Thor Market.</figcaption></figure>
 <p class="cek" data-cek="market"></p>
-<div class="foot"><span class="tech">Katalog · Pesanan · QRIS</span>
+<div class="kaki"><span class="tech">katalog / pesanan / QRIS</span>
 <a href="https://www.thormarket.site">Buka Thor Market</a></div>
 </article>
 
-<article class="card agent">
-<div class="meta"><span class="eyebrow">AI agent</span><span class="tag pill">Repo publik</span></div>
-<h3>Thor Agent</h3>
-<p>AI agent berbasis terminal. Kode sumber dan dokumentasinya tersedia di GitHub.</p>
-<div class="visual">
-<svg viewBox="0 0 640 190" role="img" aria-label="Gambar Thor Agent terhubung ke terminal, repo publik, dan dokumentasi">
-<g stroke="#f2b84b" stroke-width="2" fill="none">
-<path d="M320 95 L110 45"/><path d="M320 95 L110 150"/><path d="M320 95 L530 95"/></g>
-<g font-family="ui-monospace,monospace" font-size="16">
-<rect x="20" y="18" width="170" height="52" rx="12" fill="#1a1811" stroke="#37321f"/>
-<text x="105" y="50" fill="#f5f0e1" text-anchor="middle">terminal</text>
-<rect x="20" y="124" width="170" height="52" rx="12" fill="#1a1811" stroke="#37321f"/>
-<text x="105" y="156" fill="#f5f0e1" text-anchor="middle">dokumentasi</text>
-<rect x="450" y="69" width="170" height="52" rx="12" fill="#1a1811" stroke="#37321f"/>
-<text x="535" y="101" fill="#f5f0e1" text-anchor="middle">repo publik</text>
-<circle cx="320" cy="95" r="52" fill="#f2b84b"/>
-<text x="320" y="102" fill="#1b180f" text-anchor="middle" font-weight="bold">agent</text>
-</g></svg>
-</div>
-<div class="foot"><span class="tech">Python · Terminal</span>
+<article class="entry">
+<div class="kepala"><h3>Thor Agent</h3><span class="meta">AI agent / repo publik</span></div>
+<p>AI agent yang dijalankan dari terminal. Kode sumber dan dokumentasinya ada di GitHub, jadi cara kerjanya bisa diperiksa langsung, tidak perlu percaya penjelasan di halaman ini.</p>
+<div class="kaki"><span class="tech">Python / terminal</span>
 <a href="https://github.com/thor726/Thor-agent">Lihat repositori</a></div>
 </article>
+</section>
 
-</div>
-</div></section>
+<section id="sistem" aria-labelledby="judul-sistem">
+  <h2 id="judul-sistem">Server dan jaringan</h2>
+  <p>Server yang saya gunakan sumber dayanya terbatas. Itu memengaruhi hampir semua keputusan: aplikasi dibuat ringan, database dimatikan saat tidak dipakai, dan halaman ini pun hanya satu file HTML dengan backend Node.js tanpa dependency.</p>
+  <dl>
+  <dt>Linux</dt><dd>Menjalankan sebagian besar project di atas. Pemeriksaan gangguan dimulai dari log dan beban sistem, sebelum ada yang diubah.</dd>
+  <dt>MikroTik</dt><dd>Mengatur jaringan dan pembagian bandwidth antarlayanan.</dd>
+  <dt>Batasan</dt><dd>Alamat internal, topologi jaringan, dan data pengguna tidak ditampilkan di sini.</dd>
+  </dl>
+  </section>
 
-<section class="light" id="sistem" aria-labelledby="judul-sistem"><div class="wrap">
-<p class="eyebrow">02 / Infrastruktur</p>
-<h2 class="big" id="judul-sistem">Pengelolaan server dan jaringan</h2>
-<p class="sub">Sebagian besar project di atas berjalan di server Linux yang saya kelola sendiri. Jaringan dikelola melalui MikroTik, termasuk pembagian bandwidth antarlayanan.</p>
-<div class="map" aria-label="Gambar sederhana alur layanan">
-<div class="map-row">
-<div class="box"><b>Pengunjung</b><span>Web dan Discord</span></div>
-<span class="arrow">→</span>
-<div class="box"><b>Layanan publik</b><span>Akses melalui internet</span></div>
-<span class="arrow">→</span>
-<div class="box"><b>Aplikasi</b><span>Panel, bot, toko, dan agent</span></div>
-<span class="arrow">→</span>
-<div class="box"><b>Data</b><span>Akses terbatas</span></div>
-</div>
-<div class="layer linux"><b>Linux</b><span>Sistem operasi server, pemantauan log dan beban</span></div>
-<div class="layer mikro"><b>MikroTik</b><span>Jaringan dan pembagian bandwidth</span></div>
-</div>
-<p class="cap" style="color:#4d4632">Diagram sederhana, bukan topologi jaringan sebenarnya.</p>
-<div class="cols">
-<div><h3>Penanganan gangguan</h3>
-<p>Pemeriksaan dimulai dari log dan beban sistem sebelum perubahan dilakukan. Layanan yang tidak digunakan dimatikan untuk menjaga sumber daya server.</p></div>
-<div><h3>Keamanan informasi</h3>
-<p>Alamat internal, topologi jaringan, dan data pengguna tidak ditampilkan di halaman ini.</p></div>
-</div>
-</div></section>
+  <section id="github" aria-labelledby="judul-github">
+  <h2 id="judul-github">GitHub</h2>
+  <p>Data di bawah diambil langsung dari GitHub oleh backend halaman ini, lalu disimpan sebentar di cache. Setahun terakhir ada <strong class="total" id="gh-total">data yang sedang diambil</strong>.</p>
+  <div class="panel" id="gh-panel">
+  <p class="mut" id="gh-status">Mengambil data GitHub...</p>
+  <noscript><p>Bagian ini memerlukan JavaScript untuk menampilkan data GitHub. Profilnya tetap bisa dibuka di <a href="https://github.com/thor726">github.com/thor726</a>.</p></noscript>
+  </div>
+  <div id="gh-repos"></div>
+  <div id="gh-activity"></div>
+  </section>
 
-<section class="sec" id="github" aria-labelledby="judul-github"><div class="wrap">
-<p class="eyebrow">03 / GitHub</p>
-<div class="gh-head">
-<div><h2 class="big" id="judul-github">Aktivitas GitHub</h2>
-<p class="sub" style="margin:0">Data kontribusi, repositori, dan aktivitas publik diambil langsung dari GitHub dan diperbarui secara berkala.</p></div>
-<div class="total" id="gh-total">…<small>kontribusi setahun terakhir</small></div>
-</div>
-<div class="panel" id="gh-panel">
-<p class="mut" id="gh-status">Mengambil data GitHub…</p>
-<noscript><p>Bagian ini memerlukan JavaScript untuk menampilkan data GitHub.
-Profilnya tetap bisa dibuka di <a href="https://github.com/thor726">github.com/thor726</a>.</p></noscript>
-</div>
-<div id="gh-repos"></div>
-<div id="gh-activity"></div>
-</div></section>
+  <section id="catatan" aria-labelledby="judul-catatan">
+  <h2 id="judul-catatan">Catatan terakhir</h2>
+  <div class="catatan"><span class="tanggal">13 Des 2026</span>
+  <p>Portofolio ini pindah ke me.thoragent.web.id. Konfigurasinya sekarang di .env, supaya alamat situs, username GitHub, dan cache bisa diubah tanpa menyentuh kode.</p></div>
+  <div class="catatan"><span class="tanggal">11 Des 2026</span>
+  <p>Thor Cloud mulai dipakai mengelola project di server, termasuk database yang hanya jalan saat dipakai.</p></div>
+  <div class="catatan"><span class="tanggal">11 Des 2026</span>
+  <p>Dashboard CHRONOS disinkronkan dengan botnya, jadi pengaturan yang tampil di web sesuai dengan yang benar-benar dibaca bot.</p></div>
+  <p style="margin-top:28px">Kode halaman ini ada di <a href="https://github.com/thor726/thor-portfolio">repositori thor-portfolio</a>.</p>
+  </section>
 
-<section class="sec" id="catatan" aria-labelledby="judul-catatan"><div class="wrap">
-<p class="eyebrow">04 / Pendekatan kerja</p>
-<h2 class="big" id="judul-catatan">Cara saya bekerja</h2>
-<div class="notes" style="margin-top:40px">
-<div><h3>Efisiensi sumber daya</h3>
-<p>Server yang digunakan memiliki sumber daya terbatas, sehingga aplikasi dirancang ringan. Halaman ini menggunakan satu file HTML, JavaScript untuk data GitHub, dan backend Node.js tanpa dependency.</p></div>
-<div><h3>Pengujian dari sisi pengguna</h3>
-<p>Setiap perubahan diperiksa kembali melalui tampilan pengguna, termasuk pada layar ponsel.</p></div>
-<div><h3>Batasan akses</h3>
-<p>Fitur sistem pribadi dapat dijelaskan tanpa membuka akses atau data internalnya.</p></div>
-</div>
-</div></section>
+  <footer>
+  <span>thor. Web, bot, server, dan jaringan.</span>
+  <a href="https://github.com/thor726">github.com/thor726</a>
+  </footer>
+  </main>
+  </div>
 
-<div class="wrap closing">
-<h2 class="big">Kode sumber di GitHub</h2>
-<p>Repositori halaman ini mencakup frontend dan backend yang mengambil data GitHub.</p>
-<div class="actions"><a class="btn" href="https://github.com/thor726">GitHub thor726</a>
-<a class="plain" href="https://github.com/thor726/thor-portfolio">Repositori portofolio</a></div>
-</div>
-</main>
-<footer><div class="wrap" style="display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center">
-<strong>thor.</strong><span>Web, bot, server, dan jaringan.</span>
-<a href="https://github.com/thor726">github.com/thor726</a>
-</div></footer>
-
-<script>
+  <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const tgl=new Intl.DateTimeFormat("id-ID",{day:"numeric",month:"short",year:"numeric",timeZone:"Asia/Jakarta"});
@@ -359,7 +265,7 @@ fetch("/api/status").then(r=>r.json()).then(d=>{if(!d.ok)return;
   })}).catch(()=>{});
 
 function grafik(days){
-  const warna=["#26231a","#0e4429","#006d32","#26a641","#39d353"];
+  const warna=["#e6e1d5","#0e4429","#006d32","#26a641","#39d353"];
   const awal=new Date(days[0].d+"T00:00:00Z");
   awal.setUTCDate(awal.getUTCDate()-awal.getUTCDay());
   const sel=13, jarak=3, langkah=sel+jarak, atas=24;
@@ -369,7 +275,7 @@ function grafik(days){
     const minggu=Math.floor((t-awal)/(7*864e5)), hari=t.getUTCDay();
     if(t.getUTCMonth()!==bulanLalu&&minggu-terakhir>2){
       bulanLalu=t.getUTCMonth(); terakhir=minggu;
-      bulan+=`<text x="${minggu*langkah}" y="14" fill="#c9c0a8" font-size="12">`+
+      bulan+=`<text x="${minggu*langkah}" y="14" fill="#656258" font-size="12">`+
         t.toLocaleDateString("id-ID",{month:"short",timeZone:"UTC"})+`</text>`}
     kotak+=`<rect x="${minggu*langkah}" y="${atas+hari*langkah}" width="${sel}" height="${sel}" rx="3" fill="${warna[l]}"><title>${tgl.format(t)}</title></rect>`});
   const minggu=Math.ceil((new Date(days[days.length-1].d)-awal)/(7*864e5))+1;
@@ -379,14 +285,14 @@ function grafik(days){
 fetch("/api/github").then(r=>r.json()).then(d=>{
   if(!d.ok)throw 0;
   $("#gh-total").innerHTML=d.total.toLocaleString("id-ID")+
-    "<small>kontribusi setahun terakhir</small>";
+    "<small>kontribusi</small>";
   const aktif=d.days.filter(x=>x.l>0).length;
   $("#gh-panel").innerHTML=
     `<p class="sr">Grafik kontribusi GitHub setahun terakhir, total ${d.total} kontribusi.</p>
      <div class="graph">${grafik(d.days)}</div>
-     <div class="legend"><span>Sedikit</span>${["#26231a","#0e4429","#006d32","#26a641","#39d353"]
+     <div class="legend"><span>Sedikit</span>${["#e6e1d5","#0e4429","#006d32","#26a641","#39d353"]
        .map(c=>`<i style="background:${c}"></i>`).join("")}<span>Banyak</span>
-     <span style="margin-left:auto">${aktif} hari ada kontribusinya · data diambil ${kapan(d.fetchedAt)}</span></div>`;
+     <span style="margin-left:auto">${aktif} hari dengan kontribusi · data diambil ${kapan(d.fetchedAt)}</span></div>`;
     const grafikEl=$(".graph");grafikEl.scrollLeft=grafikEl.scrollWidth;
 $("#gh-repos").innerHTML=`<h3 class="mid">Repositori pilihan</h3>
 <p class="mut">Beberapa repositori publik. Daftar lengkap tersedia di profil GitHub.</p>
@@ -397,7 +303,7 @@ $("#gh-repos").innerHTML=`<h3 class="mid">Repositori pilihan</h3>
 </article>`).join("")}</div>`;
 if(d.activity.length)$("#gh-activity").innerHTML=
 `<h3 class="mid">Aktivitas publik terakhir</h3>
-<p class="mut">Data berasal dari event publik GitHub dan dapat muncul dengan jeda.</p>
+<p class="mut">Data berasal dari aktivitas publik GitHub dan dapat muncul dengan jeda.</p>
 <div class="panel" style="margin-top:18px"><ul class="acts">${d.activity.map(e=>
 `<li><span><strong>${esc(e.kind)}</strong> / ${esc(e.repo)}</span><time datetime="${esc(e.at)}">${kapan(e.at)}</time></li>`).join("")}</ul></div>`;
 }).catch(()=>{ $("#gh-status").innerHTML=
