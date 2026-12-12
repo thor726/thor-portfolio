@@ -1,1 +1,1 @@
-{"description":"Portofolio thor: frontend satu file, backend Node tanpa dependency.","engines":{"node":">=18"},"name":"thor-portfolio","private":true,"scripts":{"start":"node backend/server.js"},"version":"1.0.0"}
+{"description":"Portofolio thor: satu halaman ringan, backend Node tanpa dependency, data GitHub di-cache.","engines":{"node":">=18"},"name":"thor-portfolio","private":true,"scripts":{"start":"node backend/server.js"},"version":"2.0.0"}
