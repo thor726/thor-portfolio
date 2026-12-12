@@ -33,3 +33,12 @@ Port bawaan 3000 di 127.0.0.1, bisa diganti lewat environment:
 Lalu buka `http://localhost:3000` dan cek `http://localhost:3000/health`.
 
 Kode publik saya: https://github.com/thor726
+
+## Konfigurasi
+
+Salin .env.example menjadi .env, atau isi nilai yang sama lewat tab .env Thor Cloud.
+SITE_URL mengatur canonical, Open Graph, robots, dan sitemap.
+GITHUB_USERNAME, GITHUB_REPOS, dan CACHE_SECONDS mengatur data GitHub.
+CHRONOS_URL dan MARKET_URL mengatur tautan serta pemeriksaan status.
+Nilai yang tidak valid diganti nilai bawaan. Teks halaman tetap di frontend.
+PORT dan HOST diatur Thor Cloud. Restart layanan setelah mengubah konfigurasi.
