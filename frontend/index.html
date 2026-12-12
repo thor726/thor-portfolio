@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>thor - Web, server, dan jaringan</title>
+<meta name="description" content="Portofolio thor: Thor Cloud, CHRONOS, Thor Market,
+Thor Agent, server Linux, dan jaringan MikroTik.">
+<meta name="theme-color" content="#0e1216">
+<style>
+:root{color-scheme:dark;--bg:#0e1216;--card:#151b21;--ink:#f0f3f5;
+--mut:#b9c3cc;--amber:#f2b84b;--line:#29333d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:17px/1.65 system-ui,sans-serif;
+background:radial-gradient(760px 380px at 10% -90px,#1d262f,transparent 70%),var(--bg)}
+a{color:var(--amber);text-underline-offset:4px;transition:color .18s,border-color .18s}
+a:hover{color:var(--ink)}::selection{background:var(--amber);color:#0e1216}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.wrap{width:min(70rem,92%);margin:auto}.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:2;background:var(--card);padding:12px 16px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
+gap:8px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.logo{color:var(--ink);font-size:26px;font-weight:800;letter-spacing:-.04em;
+text-decoration:none;min-height:44px;display:flex;align-items:center}
+.logo b,h1 span{color:var(--amber)}nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--mut);font-weight:700;text-decoration:none;min-height:44px;
+display:flex;align-items:center;padding:0 11px}nav a:hover{color:var(--ink)}
+.hero{display:grid;gap:40px;padding:64px 0 76px}
+.eyebrow,.num{color:var(--amber);font:700 13px ui-monospace,monospace;
+letter-spacing:.13em;text-transform:uppercase;margin:0}
+h1{font-size:clamp(60px,11vw,96px);line-height:.95;letter-spacing:-.055em;margin:18px 0 24px}
+.lead{font-size:clamp(20px,2.6vw,24px);line-height:1.5;max-width:34ch;margin:0}
+.note{color:var(--mut);max-width:62ch}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px}
+.btn{background:var(--amber);color:#0e1216;padding:12px 21px;border-radius:99px;
+text-decoration:none;font-weight:800;min-height:44px;display:inline-flex;align-items:center}
+.btn:hover{color:#0e1216;background:#ffc966}
+.plain{min-height:44px;display:flex;align-items:center;font-weight:800}
+.proof{background:var(--card);border:1px solid var(--line);border-radius:20px;
+padding:26px;align-self:start}.proof ul{list-style:none;margin:16px 0 6px;padding:0}
+.proof li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
+gap:4px 16px;border-top:1px solid var(--line);padding:5px 0}
+.proof a{min-height:44px;display:flex;align-items:center;font-weight:800}
+.tag{color:var(--mut);font:700 12px ui-monospace,monospace;
+letter-spacing:.08em;text-transform:uppercase}
+section{padding:76px 0;border-top:1px solid var(--line);scroll-margin-top:18px}
+h2{font-size:clamp(34px,5vw,46px);line-height:1.1;letter-spacing:-.04em;margin:12px 0}
+.sub{color:var(--mut);max-width:66ch;margin:0 0 38px}
+.grid,.ops{display:grid;gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);
+border:1px solid var(--line);border-radius:20px;padding:28px;transition:border-color .18s}
+.card:hover{border-color:#465463}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 14px}
+.status{border:1px solid var(--line);border-radius:99px;padding:2px 10px}
+h3{font-size:27px;line-height:1.2;letter-spacing:-.03em;margin:30px 0 8px}
+.card p{color:var(--mut);margin:0}
+.card dl{margin:22px 0 8px;border-top:1px solid var(--line);padding-top:18px}
+.card dt{font:700 12px ui-monospace,monospace;letter-spacing:.1em;
+text-transform:uppercase;color:var(--amber)}
+.card dd{margin:2px 0 14px;color:var(--mut)}
+.card a,.more{margin-top:auto;min-height:44px;display:flex;align-items:center;font-weight:800}
+.more{color:var(--mut)}.ops div{border-top:2px solid var(--line);padding-top:20px}
+.ops h3,.principles h3{margin-top:0}.ops p,.principles p{color:var(--mut);max-width:62ch}
+.principles{display:grid;gap:28px}
+.principles div{border-top:3px solid var(--amber);padding-top:18px}
+footer{border-top:1px solid var(--line);padding:42px 0 48px;display:flex;flex-wrap:wrap;
+gap:20px;justify-content:space-between;align-items:center}
+footer strong{font-size:30px;letter-spacing:-.04em}footer p{color:var(--mut);margin:4px 0 0}
+@media(min-width:48rem){.grid,.ops{grid-template-columns:1fr 1fr}
+.principles{grid-template-columns:repeat(3,1fr)}.hero{padding:88px 0}}
+@media(min-width:62rem){.hero{grid-template-columns:minmax(0,1.35fr) minmax(290px,.65fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="skip" href="#isi">Lewati ke isi</a>
+<header>
+<a class="logo" href="#">thor<b>.</b></a>
+<nav aria-label="Navigasi utama"><a href="#project">Project</a>
+<a href="#operasional">Operasional</a><a href="#cara">Cara kerja</a></nav>
+</header>
+<main id="isi">
+<div class="hero"><div>
+<p class="eyebrow">Web, server, dan jaringan</p>
+<h1>thor<span>.</span></h1>
+<p class="lead">Saya membangun web, bot, dan panel, lalu mengelola
+server Linux dan jaringan MikroTik di belakangnya.</p>
+<p class="note">Fokusnya layanan yang tetap ringan di mesin kecil,
+bisa diperiksa dari HP, dan tidak membuka detail pribadi.</p>
+<div class="actions"><a class="btn" href="#project">Lihat project</a>
+<a class="plain" href="https://github.com/thor726">GitHub thor726</a></div></div>
+<aside class="proof" aria-label="Tautan publik">
+<p class="num">Bisa dibuka sekarang</p><ul>
+<li><a href="https://botdc.thormarket.site">CHRONOS</a><span class="tag">Dashboard</span></li>
+<li><a href="https://www.thormarket.site">Thor Market</a><span class="tag">Toko</span></li>
+<li><a href="https://github.com/thor726">GitHub thor726</a><span class="tag">Kode publik</span></li>
+</ul><p class="note">Thor Cloud tetap pribadi, jadi hanya fungsinya
+yang dijelaskan di bawah.</p></aside></div>
+<section id="project" aria-labelledby="judul-project">
+<p class="eyebrow">Pilihan project</p>
+<h2 id="judul-project">Project yang saya kelola</h2>
+<p class="sub">Tiap project dijelaskan dari masalahnya, keputusan yang diambil,
+dan hasil yang bisa dilihat. Yang pribadi tidak diberi akses publik.</p>
+<div class="grid">
+<article class="card"><div class="meta"><span class="num">01 / Panel</span>
+<span class="tag status">Pribadi</span></div><h3>Thor Cloud</h3>
+<p>Panel deploy pribadi untuk aplikasi, database, .env, log, dan pantauan server.</p>
+<dl><dt>Masalah</dt><dd>Deploy dan pemeriksaan server tersebar di banyak tempat,
+padahal mesinnya kecil.</dd>
+<dt>Keputusan</dt><dd>Satu panel ringan di belakang login. Database hanya
+menyala saat dipakai project-nya.</dd>
+<dt>Hasil</dt><dd>Aplikasi bisa di-deploy, lalu log dan datanya diperiksa
+dari satu tempat.</dd></dl><p class="more">Tanpa tautan publik.</p></article>
+<article class="card"><div class="meta"><span class="num">02 / Discord</span>
+<span class="tag status">Publik</span></div><h3>CHRONOS</h3>
+<p>Bot dan dashboard Discord dalam satu sistem.</p>
+<dl><dt>Masalah</dt><dd>Admin perlu mengatur bot servernya sendiri tanpa
+menyentuh server lain.</dd>
+<dt>Keputusan</dt><dd>Dashboard per server, disinkronkan dengan bot-nya.</dd>
+<dt>Hasil</dt><dd>Tiket, verifikasi, pengumuman, self roles, giveaway,
+dan polling diatur dari dashboard.</dd></dl>
+<a href="https://botdc.thormarket.site">Buka dashboard CHRONOS</a></article>
+<article class="card"><div class="meta"><span class="num">03 / Toko</span>
+<span class="tag status">Publik</span></div><h3>Thor Market</h3>
+<p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis.</p>
+<dl><dt>Masalah</dt><dd>Katalog, pesanan, dan pembayaran perlu berada
+dalam satu alur yang jelas.</dd>
+<dt>Keputusan</dt><dd>Toko publik dipisah dari pengelolaan dan data pesanannya.</dd>
+<dt>Hasil</dt><dd>Pembeli bisa membuka katalog dan membuat pesanan dari web.</dd></dl>
+<a href="https://www.thormarket.site">Buka Thor Market</a></article>
+<article class="card"><div class="meta"><span class="num">04 / Agent</span>
+<span class="tag status">Repo publik</span></div><h3>Thor Agent</h3>
+<p>AI agent yang mengutamakan terminal, dengan kode dan dokumentasi publik.</p>
+<dl><dt>Masalah</dt><dd>Pekerjaan agent perlu bisa dibaca dan diperiksa,
+bukan tersembunyi di balik widget.</dd>
+<dt>Keputusan</dt><dd>Kode dan dokumentasi ditaruh di repo publik,
+tanpa statistik yang cepat basi.</dd>
+<dt>Hasil</dt><dd>Repo bisa dibuka langsung di GitHub.</dd></dl>
+<a href="https://github.com/thor726/Thor-agent">Buka repo Thor Agent</a></article>
+</div>
+</section>
+<section id="operasional" aria-labelledby="judul-operasional">
+<p class="eyebrow">Di belakang layar</p>
+<h2 id="judul-operasional">Operasional</h2>
+<p class="sub">Bagian yang menjaga project di atas tetap bisa dipakai.</p>
+<div class="ops">
+<div><h3>Server Linux</h3><p>Menjaga layanan project tetap jalan, membaca log
+saat gangguan, dan memeriksa beban sebelum mengubah sesuatu.</p></div>
+<div><h3>MikroTik</h3><p>Mengelola jaringan dan pembagian bandwidth.
+Topologi, alamat, dan data pengguna tidak ditampilkan.</p></div>
+</div>
+</section>
+<section id="cara" aria-labelledby="judul-cara">
+<p class="eyebrow">Prinsip</p>
+<h2 id="judul-cara">Cara kerja</h2>
+<p class="sub">Keputusan diambil dari batasan mesin dan cara layanan dipakai.</p>
+<div class="principles">
+<div><h3>Ringan</h3><p>Frontend portofolio ini satu file tanpa JavaScript,
+dilayani backend ringan tanpa dependency.</p></div>
+<div><h3>Terbukti</h3><p>Hasil dibuka dan diperiksa dari tampilan pengguna,
+termasuk layar HP, bukan hanya dianggap jalan.</p></div>
+<div><h3>Tertutup seperlunya</h3><p>Project pribadi dijelaskan fungsinya.
+Akses dan detail internal tetap tertutup.</p></div>
+</div>
+</section>
+</main>
+<footer><div><strong>thor.</strong>
+<p>Web, server, dan jaringan. Kode publik saya ada di GitHub.</p></div>
+<a class="btn" href="https://github.com/thor726">GitHub thor726</a></footer>
+</div>
+</body>
+</html>
