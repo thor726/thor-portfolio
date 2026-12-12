@@ -6,124 +6,15 @@
 <title>thor | Web, Server, dan Jaringan</title>
 <meta name="description" content="Portofolio thor: aplikasi web, bot Discord, panel server, Linux, dan jaringan MikroTik.">
 <link rel="canonical" href="https://me.thoragent.web.id/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#fcfcfa">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0b0d">
 <meta property="og:type" content="website">
 <meta property="og:title" content="thor | Web, Server, dan Jaringan">
 <meta property="og:description" content="Project web, bot Discord, toko digital, dan AI agent, beserta server Linux dan jaringan MikroTik yang saya kelola.">
 <meta property="og:url" content="https://me.thoragent.web.id/">
-<meta property="og:image" content="https://me.thoragent.web.id/og.png">
+<meta property="og:image" content="https://me.thoragent.web.id/assets/images/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-:root{color-scheme:light;--bg:#fcfcfa;--ink:#20201d;--mut:#656258;
---line:#ded9cd;--aksen:#a64b12;--hijau:#177245}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);
-font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:break-word}
-a{color:var(--aksen);text-underline-offset:3px}
-a:hover{color:var(--ink)}
-::selection{background:#f0d9b8}
-:focus-visible{outline:3px solid var(--aksen);outline-offset:3px}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:16px;top:16px;z-index:9;background:var(--ink);color:#fff;padding:12px 16px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.page{display:grid;grid-template-columns:205px minmax(0,1fr);gap:70px;
-width:min(1120px,100% - 48px);margin:auto;
-padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
-header{position:sticky;top:0;align-self:start;padding:52px 0 32px}
-.nama{font-family:Georgia,"Times New Roman",serif;font-size:34px;
-font-weight:500;color:var(--ink);text-decoration:none}
-.nama b{color:var(--aksen)}
-.kerja{color:var(--mut);font-size:14px;line-height:1.55;margin:8px 0 34px}
-nav a{display:flex;align-items:center;min-height:44px;color:var(--ink);
-text-decoration:none;border-top:1px solid var(--line)}
-nav a:last-child{border-bottom:1px solid var(--line)}
-nav a[aria-current]{color:var(--aksen);font-weight:700}
-.samping{font-size:14px;color:var(--mut);margin-top:28px}
-.samping a{display:inline-flex;min-height:44px;align-items:center}
-main{min-width:0;max-width:790px;padding:52px 0 72px}
-h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.015em}
-h1{font-size:44px;line-height:1.12;margin:0 0 22px}
-h2{font-size:31px;line-height:1.2;margin:0 0 14px}
-h3{font-size:21px;line-height:1.3;margin:0 0 8px}
-p{margin:0 0 14px}
-.intro{font-size:19px;line-height:1.65}
-.intro p{max-width:62ch}
-section{border-top:1px solid var(--ink);margin-top:68px;padding-top:26px;
-scroll-margin-top:24px}
-.mut,.cek{color:var(--mut)}
-.meta,.tech,figcaption,time,.tanggal{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-font-size:12.5px;color:var(--mut)}
-.jalan{margin-top:38px}
-.jalan h2{font-family:system-ui,sans-serif;font-size:15px;font-weight:700;
-letter-spacing:.06em;text-transform:uppercase}
-.jalan ul,.acts{list-style:none;margin:0;padding:0}
-.jalan li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;
-align-items:baseline;border-top:1px solid var(--line);padding:13px 0}
-.jalan li:last-child{border-bottom:1px solid var(--line)}
-.jalan small{display:block;color:var(--mut);font-size:14px}
-.cek{font-size:13px;text-align:right}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;
-background:#bbb4a4;margin-right:7px}
-.dot.on{background:var(--hijau)}.dot.off{background:#b3261e}
-.entry{margin:48px 0 0}
-.entry:first-of-type{margin-top:34px}
-.entry p{max-width:64ch}
-.kepala{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;
-justify-content:space-between}
-figure{margin:20px 0 8px}
-figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
-figcaption{margin-top:8px}
-.sempit{width:84%}
-.kaki{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;
-align-items:center;margin-top:16px}
-.kaki a{display:inline-flex;min-height:44px;align-items:center;font-weight:650}
-dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 24px;margin:24px 0}
-dt{font-weight:700;border-top:1px solid var(--line);padding:14px 0}
-dd{margin:0;border-top:1px solid var(--line);padding:14px 0;color:#3d3c37}
-.total small{font-size:14px;font-weight:400;color:var(--mut);margin-left:8px}
-.panel{margin-top:18px}
-.graph{overflow-x:auto;padding:14px 0 8px;-webkit-overflow-scrolling:touch}
-.graph svg{display:block;min-width:760px;width:100%;height:auto}
-.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;
-font-size:12.5px;color:var(--mut)}
-.legend i{width:11px;height:11px;border-radius:2px}
-.mid{margin-top:44px}
-.repo{border-top:1px solid var(--line);padding:18px 0}
-.repo h4{font-size:18px;margin:0 0 5px}
-.repo p{color:#3d3c37;margin-bottom:7px;max-width:66ch}
-.acts li{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;
-border-top:1px solid var(--line);padding:13px 0}
-.catatan{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 26px;
-border-top:1px solid var(--line);padding:20px 0}
-.catatan p{max-width:62ch;margin:0}
-footer{border-top:1px solid var(--ink);margin-top:68px;padding:22px 0 8px;
-display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;
-color:var(--mut);font-size:14px}
-footer a{display:inline-flex;min-height:44px;align-items:center}
-@media(max-width:840px){
-.page{display:block;width:min(720px,100% - 40px)}
-header{position:static;padding:28px 0 18px;border-bottom:1px solid var(--ink)}
-.kerja{margin-bottom:16px}
-nav{display:flex;flex-wrap:wrap;gap:0 20px}
-nav a,nav a:last-child{border:0}
-.samping{margin-top:4px}
-main{padding:38px 0 60px}
-}
-@media(max-width:540px){
-.page{width:calc(100% - 32px)}
-h1{font-size:37px}h2{font-size:28px}
-.intro{font-size:18px}
-.sempit{width:100%}
-dl,.catatan{grid-template-columns:1fr}
-dt{padding-bottom:2px}dd{border-top:0;padding-top:2px}
-.jalan li{grid-template-columns:1fr}
-.cek{text-align:left}
-section{margin-top:54px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="/css/style.css?v=20261213">
 </head>
 <body>
 <a class="skip" href="#isi">Lewati ke isi</a>
@@ -141,174 +32,119 @@ section{margin-top:54px}
 </header>
 <main id="isi">
 <div class="intro">
-<h1>Saya thor.</h1>
-<p>Saya mengembangkan aplikasi web, bot Discord, dan panel server. Sebagian besar berjalan di server Linux yang saya kelola sendiri, dengan jaringan yang diatur melalui MikroTik.</p>
-<p>Halaman ini adalah daftar sistem yang masih saya rawat. Yang publik bisa dibuka langsung. Yang pribadi saya jelaskan fiturnya, tanpa membuka akses atau data internalnya.</p>
-</div>
+<figure class="hero-gambar">
+<img class="utama" src="/assets/images/chronos.jpg" width="960" height="455" alt="Tangkapan layar halaman publik CHRONOS">
+<img class="kecil" src="/assets/images/market.jpg" width="960" height="351" alt="">
+<figcaption>Dua project publik saya: CHRONOS dan Thor Market.</figcaption>
+</figure>
+<div class="hero-isi">
+  <p class="kicker">Halo, saya</p>
+  <h1>thor<b>.</b></h1>
+  <div class="garis" aria-hidden="true"></div>
+  <div class="peran" aria-label="Aplikasi web, bot Discord, server Linux, jaringan MikroTik">
+  <div aria-hidden="true"><span>Aplikasi Web</span><span>Bot Discord</span><span>Server Linux</span><span>MikroTik</span><span>Aplikasi Web</span></div>
+  </div>
+  <p>Saya mengembangkan aplikasi web, bot Discord, dan panel server. Sebagian besar berjalan di server Linux yang saya kelola sendiri, dengan jaringan yang diatur melalui MikroTik.</p>
+  <p>Halaman ini adalah daftar sistem yang masih saya rawat. Yang publik bisa dibuka langsung. Yang pribadi saya jelaskan fiturnya, tanpa membuka akses atau data internalnya.</p>
+  <div class="tombol"><a href="#project">Lihat Project</a><a href="https://github.com/thor726">GitHub</a></div>
+  </div>
+  </div>
 
-<div class="jalan">
-<h2>Yang sedang jalan</h2>
-<ul>
-<li><span><a href="https://botdc.thormarket.site">CHRONOS</a><small>Bot Discord dan dashboard web</small></span>
-<span class="cek"><i class="dot" data-dot="chronos"></i><span data-cek="chronos">status dicek server</span></span></li>
-<li><span><a href="https://www.thormarket.site">Thor Market</a><small>Toko layanan digital</small></span>
-<span class="cek"><i class="dot" data-dot="market"></i><span data-cek="market">status dicek server</span></span></li>
-<li><span>Thor Cloud<small>Panel untuk server pribadi</small></span>
-<span class="cek">pribadi</span></li>
-<li><span><a href="https://github.com/thor726/Thor-agent">Thor Agent</a><small>AI agent berbasis terminal</small></span>
-<span class="cek">repo publik</span></li>
-</ul>
-</div>
+  <div class="jalan">
+  <h2>Yang sedang jalan</h2>
+  <ul>
+  <li><span><a href="https://botdc.thormarket.site">CHRONOS</a><small>Bot Discord dan dashboard web</small></span>
+  <span class="cek"><i class="dot" data-dot="chronos"></i><span data-cek="chronos">status dicek server</span></span></li>
+  <li><span><a href="https://www.thormarket.site">Thor Market</a><small>Toko layanan digital</small></span>
+  <span class="cek"><i class="dot" data-dot="market"></i><span data-cek="market">status dicek server</span></span></li>
+  <li><span>Thor Cloud<small>Panel untuk server pribadi</small></span>
+  <span class="cek">pribadi</span></li>
+  <li><span><a href="https://github.com/thor726/Thor-agent">Thor Agent</a><small>AI agent berbasis terminal</small></span>
+  <span class="cek">repo publik</span></li>
+  </ul>
+  </div>
 
-<section id="project" aria-labelledby="judul-project">
-<h2 id="judul-project">Project</h2>
+  <section id="project" aria-labelledby="judul-project">
+  <h2 id="judul-project">Project</h2>
 
-<article class="entry">
-<div class="kepala"><h3>CHRONOS</h3><span class="meta">bot Discord / publik</span></div>
-<p>Bot Discord dengan dashboard web untuk mengelola tiket, verifikasi, pengumuman, self roles, giveaway, dan polling. Setiap server hanya dapat mengakses dan mengubah konfigurasinya sendiri.</p>
-<figure><img src="/chronos.jpg" width="960" height="455" loading="lazy" decoding="async" alt="Tangkapan layar halaman publik CHRONOS: bot Discord dengan tombol Add to Server">
-<figcaption>Halaman publik CHRONOS, diambil dari situsnya langsung.</figcaption></figure>
-<p class="cek" data-cek="chronos"></p>
-<div class="kaki"><span class="tech">discord.js / TypeScript / Node.js</span>
-<a href="https://botdc.thormarket.site">Buka dashboard</a></div>
-</article>
+  <article class="entry">
+  <div class="kepala"><h3>CHRONOS</h3><span class="meta">bot Discord / publik</span></div>
+  <p>Bot Discord dengan dashboard web untuk mengelola tiket, verifikasi, pengumuman, self roles, giveaway, dan polling. Setiap server hanya dapat mengakses dan mengubah konfigurasinya sendiri.</p>
+  <figure><img src="/assets/images/chronos.jpg" width="960" height="455" loading="lazy" decoding="async" alt="Tangkapan layar halaman publik CHRONOS: bot Discord dengan tombol Add to Server">
+  <figcaption>Halaman publik CHRONOS, diambil dari situsnya langsung.</figcaption></figure>
+  <p class="cek" data-cek="chronos"></p>
+  <div class="kaki"><span class="tech">discord.js / TypeScript / Node.js</span>
+  <a href="https://botdc.thormarket.site">Buka dashboard</a></div>
+  </article>
 
-<article class="entry">
-<div class="kepala"><h3>Thor Cloud</h3><span class="meta">panel server / pribadi</span></div>
-<p>Panel ini saya buat karena pekerjaan server sebelumnya tersebar di beberapa tempat. Sekarang deploy, log, variabel lingkungan, dan database dikelola dari satu tempat, dari desktop maupun ponsel.</p>
-<dl>
-<dt>Deploy</dt><dd>Aplikasi web pribadi, dengan log build dan log jalan yang terpisah.</dd>
-<dt>Database</dt><dd>Hanya dijalankan saat digunakan, supaya memori server tidak habis untuk layanan yang menganggur.</dd>
-<dt>Akses</dt><dd>Di belakang login. Tangkapan layarnya tidak saya tampilkan di halaman publik.</dd>
-</dl>
-<div class="kaki"><span class="tech">Rust / Linux / systemd</span><span class="cek">akses terbatas</span></div>
-</article>
+  <article class="entry">
+    <div class="kepala"><h3>Thor Cloud</h3><span class="meta">panel server / pribadi</span></div>
+    <p>Panel ini saya buat karena pekerjaan server sebelumnya tersebar di beberapa tempat. Sekarang deploy, log, variabel lingkungan, dan database dikelola dari satu tempat, dari desktop maupun ponsel.</p>
+    <dl>
+    <dt>Deploy</dt><dd>Aplikasi web pribadi, dengan log build dan log jalan yang terpisah.</dd>
+    <dt>Database</dt><dd>Hanya dijalankan saat digunakan, supaya memori server tidak habis untuk layanan yang menganggur.</dd>
+    <dt>Akses</dt><dd>Di belakang login. Tangkapan layarnya tidak saya tampilkan di halaman publik.</dd>
+    </dl>
+    <div class="kaki"><span class="tech">Rust / Linux / systemd</span><span class="cek">akses terbatas</span></div>
+    </article>
 
-<article class="entry">
-<div class="kepala"><h3>Thor Market</h3><span class="meta">toko / publik</span></div>
-<p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis. Antarmuka pembeli dipisahkan dari pengelolaan pesanan.</p>
-<figure class="sempit"><img src="/market.jpg" width="960" height="351" loading="lazy" decoding="async" alt="Tangkapan layar beranda Thor Market dengan tombol Lihat Toko dan Lacak Pesanan">
-<figcaption>Beranda Thor Market.</figcaption></figure>
-<p class="cek" data-cek="market"></p>
-<div class="kaki"><span class="tech">katalog / pesanan / QRIS</span>
-<a href="https://www.thormarket.site">Buka Thor Market</a></div>
-</article>
+    <article class="entry">
+    <div class="kepala"><h3>Thor Market</h3><span class="meta">toko / publik</span></div>
+    <p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis. Antarmuka pembeli dipisahkan dari pengelolaan pesanan.</p>
+    <figure class="sempit"><img src="/assets/images/market.jpg" width="960" height="351" loading="lazy" decoding="async" alt="Tangkapan layar beranda Thor Market dengan tombol Lihat Toko dan Lacak Pesanan">
+    <figcaption>Beranda Thor Market.</figcaption></figure>
+    <p class="cek" data-cek="market"></p>
+    <div class="kaki"><span class="tech">katalog / pesanan / QRIS</span>
+    <a href="https://www.thormarket.site">Buka Thor Market</a></div>
+    </article>
 
-<article class="entry">
-<div class="kepala"><h3>Thor Agent</h3><span class="meta">AI agent / repo publik</span></div>
-<p>AI agent yang dijalankan dari terminal. Kode sumber dan dokumentasinya ada di GitHub, jadi cara kerjanya bisa diperiksa langsung, tidak perlu percaya penjelasan di halaman ini.</p>
-<div class="kaki"><span class="tech">Python / terminal</span>
-<a href="https://github.com/thor726/Thor-agent">Lihat repositori</a></div>
-</article>
-</section>
+    <article class="entry">
+    <div class="kepala"><h3>Thor Agent</h3><span class="meta">AI agent / repo publik</span></div>
+    <p>AI agent yang dijalankan dari terminal. Kode sumber dan dokumentasinya ada di GitHub, jadi cara kerjanya bisa diperiksa langsung, tidak perlu percaya penjelasan di halaman ini.</p>
+    <div class="kaki"><span class="tech">Python / terminal</span>
+    <a href="https://github.com/thor726/Thor-agent">Lihat repositori</a></div>
+    </article>
+    </section>
 
-<section id="sistem" aria-labelledby="judul-sistem">
-  <h2 id="judul-sistem">Server dan jaringan</h2>
-  <p>Server yang saya gunakan sumber dayanya terbatas. Itu memengaruhi hampir semua keputusan: aplikasi dibuat ringan, database dimatikan saat tidak dipakai, dan halaman ini pun hanya satu file HTML dengan backend Node.js tanpa dependency.</p>
-  <dl>
-  <dt>Linux</dt><dd>Menjalankan sebagian besar project di atas. Pemeriksaan gangguan dimulai dari log dan beban sistem, sebelum ada yang diubah.</dd>
-  <dt>MikroTik</dt><dd>Mengatur jaringan dan pembagian bandwidth antarlayanan.</dd>
-  <dt>Batasan</dt><dd>Alamat internal, topologi jaringan, dan data pengguna tidak ditampilkan di sini.</dd>
-  </dl>
+    <section id="sistem" aria-labelledby="judul-sistem">
+    <h2 id="judul-sistem">Server dan jaringan</h2>
+    <p>Server yang saya gunakan sumber dayanya terbatas. Itu memengaruhi hampir semua keputusan: aplikasi dibuat ringan, database dimatikan saat tidak dipakai, dan halaman ini pun hanya HTML, CSS, dan JavaScript kecil dengan backend Node.js tanpa dependency.</p>
+    <dl>
+    <dt>Linux</dt><dd>Menjalankan sebagian besar project di atas. Pemeriksaan gangguan dimulai dari log dan beban sistem, sebelum ada yang diubah.</dd>
+    <dt>MikroTik</dt><dd>Mengatur jaringan dan pembagian bandwidth antarlayanan.</dd>
+    <dt>Batasan</dt><dd>Alamat internal, topologi jaringan, dan data pengguna tidak ditampilkan di sini.</dd>
+    </dl>
   </section>
 
   <section id="github" aria-labelledby="judul-github">
-  <h2 id="judul-github">GitHub</h2>
-  <p>Data di bawah diambil langsung dari GitHub oleh backend halaman ini, lalu disimpan sebentar di cache. Setahun terakhir ada <strong class="total" id="gh-total">data yang sedang diambil</strong>.</p>
-  <div class="panel" id="gh-panel">
-  <p class="mut" id="gh-status">Mengambil data GitHub...</p>
-  <noscript><p>Bagian ini memerlukan JavaScript untuk menampilkan data GitHub. Profilnya tetap bisa dibuka di <a href="https://github.com/thor726">github.com/thor726</a>.</p></noscript>
-  </div>
-  <div id="gh-repos"></div>
-  <div id="gh-activity"></div>
-  </section>
+    <h2 id="judul-github">GitHub</h2>
+    <p>Data di bawah diambil langsung dari GitHub oleh backend halaman ini, lalu disimpan sebentar di cache. Setahun terakhir ada <strong class="total" id="gh-total">data yang sedang diambil</strong>.</p>
+    <div class="panel" id="gh-panel">
+    <p class="mut" id="gh-status">Mengambil data GitHub...</p>
+    <noscript><p>Bagian ini memerlukan JavaScript untuk menampilkan data GitHub. Profilnya tetap bisa dibuka di <a href="https://github.com/thor726">github.com/thor726</a>.</p></noscript>
+    </div>
+    <div id="gh-repos"></div>
+    <div id="gh-activity"></div>
+    </section>
 
-  <section id="catatan" aria-labelledby="judul-catatan">
-  <h2 id="judul-catatan">Catatan terakhir</h2>
-  <div class="catatan"><span class="tanggal">13 Des 2026</span>
-  <p>Portofolio ini pindah ke me.thoragent.web.id. Konfigurasinya sekarang di .env, supaya alamat situs, username GitHub, dan cache bisa diubah tanpa menyentuh kode.</p></div>
-  <div class="catatan"><span class="tanggal">11 Des 2026</span>
-  <p>Thor Cloud mulai dipakai mengelola project di server, termasuk database yang hanya jalan saat dipakai.</p></div>
-  <div class="catatan"><span class="tanggal">11 Des 2026</span>
-  <p>Dashboard CHRONOS disinkronkan dengan botnya, jadi pengaturan yang tampil di web sesuai dengan yang benar-benar dibaca bot.</p></div>
-  <p style="margin-top:28px">Kode halaman ini ada di <a href="https://github.com/thor726/thor-portfolio">repositori thor-portfolio</a>.</p>
-  </section>
+    <section id="catatan" aria-labelledby="judul-catatan">
+    <h2 id="judul-catatan">Catatan terakhir</h2>
+    <div class="catatan"><span class="tanggal">13 Des 2026</span>
+    <p>Portofolio ini pindah ke me.thoragent.web.id. Konfigurasinya sekarang di .env, supaya alamat situs, username GitHub, dan cache bisa diubah tanpa menyentuh kode.</p></div>
+    <div class="catatan"><span class="tanggal">11 Des 2026</span>
+    <p>Thor Cloud mulai dipakai mengelola project di server, termasuk database yang hanya jalan saat dipakai.</p></div>
+    <div class="catatan"><span class="tanggal">11 Des 2026</span>
+    <p>Dashboard CHRONOS disinkronkan dengan botnya, jadi pengaturan yang tampil di web sesuai dengan yang benar-benar dibaca bot.</p></div>
+    <p style="margin-top:28px">Kode halaman ini ada di <a href="https://github.com/thor726/thor-portfolio">repositori thor-portfolio</a>.</p>
+    </section>
 
-  <footer>
-  <span>thor. Web, bot, server, dan jaringan.</span>
-  <a href="https://github.com/thor726">github.com/thor726</a>
-  </footer>
-  </main>
-  </div>
+    <footer>
+    <span>thor. Web, bot, server, dan jaringan.</span>
+    <a href="https://github.com/thor726">github.com/thor726</a>
+    </footer>
+    </main>
+    </div>
 
-  <script>
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const tgl=new Intl.DateTimeFormat("id-ID",{day:"numeric",month:"short",year:"numeric",timeZone:"Asia/Jakarta"});
-const jam=new Intl.DateTimeFormat("id-ID",{hour:"2-digit",minute:"2-digit",timeZone:"Asia/Jakarta"});
-const kapan=iso=>tgl.format(new Date(iso))+", "+jam.format(new Date(iso))+" WIB";
-
-// tandai menu yang lagi dibaca
-const tautan=Object.fromEntries($$("nav a").map(a=>[a.hash.slice(1),a]));
-const pengamat=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
-  $$("nav a").forEach(a=>a.removeAttribute("aria-current"));
-  tautan[e.target.id]?.setAttribute("aria-current","true")}),{rootMargin:"-35% 0px -55%"});
-["project","sistem","github","catatan"].forEach(id=>pengamat.observe(document.getElementById(id)));
-
-// status dua alamat publik, dicek server dan disimpan lima menit
-fetch("/api/status").then(r=>r.json()).then(d=>{if(!d.ok)return;
-  d.sites.forEach(s=>{
-    $$(`[data-dot="${s.id}"]`).forEach(el=>el.classList.add(s.online?"on":"off"));
-    $$(`[data-cek="${s.id}"]`).forEach(el=>el.textContent=el.tagName==="SMALL"
-      ? el.textContent.split(" · ")[0]+" · "+(s.online?"online":"belum terkonfirmasi")
-      : (s.online?"Online, dicek ":"Belum terkonfirmasi, dicek ")+kapan(d.checkedAt));
-  })}).catch(()=>{});
-
-function grafik(days){
-  const warna=["#e6e1d5","#0e4429","#006d32","#26a641","#39d353"];
-  const awal=new Date(days[0].d+"T00:00:00Z");
-  awal.setUTCDate(awal.getUTCDate()-awal.getUTCDay());
-  const sel=13, jarak=3, langkah=sel+jarak, atas=24;
-  let bulan="", kotak="", terakhir=-9, bulanLalu=-1;
-  days.forEach(({d,l})=>{
-    const t=new Date(d+"T00:00:00Z");
-    const minggu=Math.floor((t-awal)/(7*864e5)), hari=t.getUTCDay();
-    if(t.getUTCMonth()!==bulanLalu&&minggu-terakhir>2){
-      bulanLalu=t.getUTCMonth(); terakhir=minggu;
-      bulan+=`<text x="${minggu*langkah}" y="14" fill="#656258" font-size="12">`+
-        t.toLocaleDateString("id-ID",{month:"short",timeZone:"UTC"})+`</text>`}
-    kotak+=`<rect x="${minggu*langkah}" y="${atas+hari*langkah}" width="${sel}" height="${sel}" rx="3" fill="${warna[l]}"><title>${tgl.format(t)}</title></rect>`});
-  const minggu=Math.ceil((new Date(days[days.length-1].d)-awal)/(7*864e5))+1;
-  return `<svg viewBox="0 0 ${minggu*langkah} ${atas+7*langkah}" aria-hidden="true">${bulan}${kotak}</svg>`;
-}
-
-fetch("/api/github").then(r=>r.json()).then(d=>{
-  if(!d.ok)throw 0;
-  $("#gh-total").innerHTML=d.total.toLocaleString("id-ID")+
-    "<small>kontribusi</small>";
-  const aktif=d.days.filter(x=>x.l>0).length;
-  $("#gh-panel").innerHTML=
-    `<p class="sr">Grafik kontribusi GitHub setahun terakhir, total ${d.total} kontribusi.</p>
-     <div class="graph">${grafik(d.days)}</div>
-     <div class="legend"><span>Sedikit</span>${["#e6e1d5","#0e4429","#006d32","#26a641","#39d353"]
-       .map(c=>`<i style="background:${c}"></i>`).join("")}<span>Banyak</span>
-     <span style="margin-left:auto">${aktif} hari dengan kontribusi · data diambil ${kapan(d.fetchedAt)}</span></div>`;
-    const grafikEl=$(".graph");grafikEl.scrollLeft=grafikEl.scrollWidth;
-$("#gh-repos").innerHTML=`<h3 class="mid">Repositori pilihan</h3>
-<p class="mut">Beberapa repositori publik. Daftar lengkap tersedia di profil GitHub.</p>
-<div class="gh-grid">${d.repos.map(r=>`<article class="repo">
-<h4><a href="${esc(r.url)}">${esc(r.name)}</a></h4>
-<p>${esc(r.description||"Tanpa deskripsi di GitHub.")}</p>
-<span class="tech">${r.language?esc(r.language)+" / ":""}diperbarui ${tgl.format(new Date(r.updatedAt))}</span>
-</article>`).join("")}</div>`;
-if(d.activity.length)$("#gh-activity").innerHTML=
-`<h3 class="mid">Aktivitas publik terakhir</h3>
-<p class="mut">Data berasal dari aktivitas publik GitHub dan dapat muncul dengan jeda.</p>
-<div class="panel" style="margin-top:18px"><ul class="acts">${d.activity.map(e=>
-`<li><span><strong>${esc(e.kind)}</strong> / ${esc(e.repo)}</span><time datetime="${esc(e.at)}">${kapan(e.at)}</time></li>`).join("")}</ul></div>`;
-}).catch(()=>{ $("#gh-status").innerHTML=
-`Data GitHub sedang tidak dapat diambil. Profil tetap dapat dibuka di
-<a href="https://github.com/thor726">github.com/thor726</a>.`; });
-</script>
-</body>
-</html>
+    <script src="/js/main.js?v=20261213" defer></script>
+    </body>
+    </html>

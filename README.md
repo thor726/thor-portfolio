@@ -2,16 +2,27 @@
 
 Portofolio saya. Satu halaman, jalan di server kecil saya sendiri.
 
-## Isinya
+## Struktur
 
-- `frontend/index.html` - HTML dan CSS dalam satu file, plus JavaScript
-  kecil buat menampilkan data GitHub dan status dua alamat publik.
-  Tanpa framework, tanpa font unduhan, tangkapan layar halaman publik CHRONOS dan Thor Market, sisanya
-  visual CSS dan SVG sendiri.
-- `frontend/404.html`, `favicon.svg`, `og.png`, `robots.txt`,
-  `sitemap.xml` - kelengkapan kecilnya.
-- `backend/server.js` - server Node tanpa dependency. Melayani folder
-  frontend, `/health`, `/api/github`, dan `/api/status`.
+    frontend/
+      index.html        isi halaman
+      404.html          halaman tidak ditemukan
+      robots.txt
+      sitemap.xml
+      css/style.css     semua tampilan
+      js/main.js        data GitHub, status, dan navigasi aktif
+      assets/images/    tangkapan layar publik, favicon, dan gambar OG
+    backend/
+      server.js         titik masuk dan rute
+      config.js         konfigurasi dari .env
+      lib/cache.js      cache memori satu pengambilan
+      lib/static.js     file statis, header keamanan, dan 404
+      services/github.js
+      services/status.js
+    .env.example
+
+Tanpa framework dan tanpa dependency. Tangkapan layar yang dipakai
+hanya halaman publik CHRONOS dan Thor Market.
 
 Data GitHub diambil tanpa token dari halaman kontribusi publik dan API
 publik, disimpan lima menit, satu pengambilan untuk semua pengunjung,
