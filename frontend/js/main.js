@@ -37,7 +37,7 @@ const pengamat = new IntersectionObserver(
   pengamat.observe(document.getElementById(id)),
 );
 
-// status dua alamat publik, dicek server dan disimpan lima menit
+// status alamat publik, dicek server dan disimpan lima menit
 fetch("/api/status")
   .then((r) => r.json())
   .then((d) => {

@@ -50,7 +50,7 @@ section{padding:84px 0 10px;scroll-margin-top:20px}
 .jalan h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:22px}
 .jalan h2::after{display:none}
 .jalan ul,.acts{list-style:none;margin:0;padding:0}
-.jalan ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.jalan ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .jalan li{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--pink);border-radius:13px;padding:20px;min-height:132px}
 .jalan li>span:first-child{color:#fff;font-weight:800;font-size:19px}
 .jalan small{display:block;color:var(--mut);font-size:13.5px;font-weight:400;margin:5px 0 16px}
@@ -94,7 +94,7 @@ dd{margin:-14px 0 0;background:#292930;border:1px solid var(--line);border-top:0
 .catatan p{max-width:68ch;margin:0}
 footer{border-top:1px solid var(--line);margin-top:76px;padding:24px 0 6px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;color:var(--mut);font-size:14px}
 footer a{display:inline-flex;min-height:44px;align-items:center}
-@media(max-width:1180px){.jalan ul{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:0 42px 56px}.intro{gap:40px}}
+@media(max-width:1180px){.jalan ul{grid-template-columns:repeat(3,minmax(0,1fr))}main{padding:0 42px 56px}.intro{gap:40px}}
 @media(max-width:900px){
 body::before{width:58vw;clip-path:polygon(0 0,100% 0,0 34%)}
 .page{margin:16px 16px 104px}
@@ -103,6 +103,7 @@ header{left:12px;right:12px;top:auto;bottom:calc(12px + env(safe-area-inset-bott
 main{padding:0 34px 52px}
 .intro{min-height:0;grid-template-columns:1fr;gap:44px;padding:38px 0 58px}
 .hero-gambar{max-width:620px;width:100%;margin:auto}
+.jalan ul{grid-template-columns:repeat(2,minmax(0,1fr))}
 #project,.gh-grid{grid-template-columns:1fr}.entry:first-of-type{grid-column:auto}
 }
 @media(max-width:600px){

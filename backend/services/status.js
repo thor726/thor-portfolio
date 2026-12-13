@@ -1,10 +1,11 @@
-const { chronosUrl, marketUrl } = require("../config");
+const { chronosUrl, llmUrl, marketUrl } = require("../config");
 const { cached } = require("../lib/cache");
 
-// Hanya dua alamat publik yang memang ditautkan halaman ini.
+// Hanya alamat publik yang memang ditautkan halaman ini.
 const status = cached(async () => {
   const targets = [
     ["chronos", chronosUrl],
+    ["llm", llmUrl],
     ["market", marketUrl],
   ];
   const sites = await Promise.all(

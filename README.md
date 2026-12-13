@@ -22,12 +22,12 @@ Portofolio saya. Satu halaman, jalan di server kecil saya sendiri.
     .env.example
 
 Tanpa framework dan tanpa dependency. Tangkapan layar yang dipakai
-hanya halaman publik CHRONOS dan Thor Market.
+hanya halaman publik CHRONOS, ThorHub LLM, dan Thor Market.
 
 Data GitHub diambil tanpa token dari halaman kontribusi publik dan API
 publik, disimpan lima menit, satu pengambilan untuk semua pengunjung,
 dan data lama tetap disajikan kalau GitHub lagi nggak bisa dihubungi.
-Status yang dicek cuma dua alamat publik yang memang ditautkan halaman
+Status yang dicek cuma alamat publik yang memang ditautkan halaman
 ini. Nggak ada analytics tambahan dari kode ini; kalau ada beacon di
 situs live, itu suntikan Cloudflare.
 
@@ -50,6 +50,6 @@ Kode publik saya: https://github.com/thor726
 Salin .env.example menjadi .env, atau isi nilai yang sama lewat tab .env Thor Cloud.
 SITE_URL mengatur canonical, Open Graph, robots, dan sitemap.
 GITHUB_USERNAME, GITHUB_REPOS, dan CACHE_SECONDS mengatur data GitHub.
-CHRONOS_URL dan MARKET_URL mengatur tautan serta pemeriksaan status.
+CHRONOS_URL, MARKET_URL, dan LLM_URL mengatur tautan serta pemeriksaan status.
 Nilai yang tidak valid diganti nilai bawaan. Teks halaman tetap di frontend.
 PORT dan HOST diatur Thor Cloud. Restart layanan setelah mengubah konfigurasi.

@@ -19,6 +19,7 @@ function urlEnv(k, d) {
 const siteUrl = urlEnv("SITE_URL", "https://me.thoragent.web.id");
 const chronosUrl = urlEnv("CHRONOS_URL", "https://botdc.thormarket.site");
 const marketUrl = urlEnv("MARKET_URL", "https://www.thormarket.site");
+const llmUrl = urlEnv("LLM_URL", "https://llm.thormarket.site");
 const userInput = env("GITHUB_USERNAME", "thor726");
 const githubUser = /^[A-Za-z0-9-]+$/.test(userInput) ? userInput : "thor726";
 const githubRepos = env(
@@ -38,6 +39,7 @@ const render = (text) =>
     .replaceAll("https://me.thoragent.web.id", siteUrl)
     .replaceAll("https://botdc.thormarket.site", chronosUrl)
     .replaceAll("https://www.thormarket.site", marketUrl)
+    .replaceAll("https://llm.thormarket.site", llmUrl)
     .replaceAll("thor726", githubUser);
 const port = Number(process.env.PORT || 3000);
 const host = process.env.HOST || "127.0.0.1";
@@ -46,6 +48,7 @@ module.exports = {
   siteUrl,
   chronosUrl,
   marketUrl,
+  llmUrl,
   githubUser,
   githubRepos,
   cacheMs,
