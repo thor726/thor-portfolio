@@ -10,21 +10,20 @@ a:hover{color:#fff}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:16px;top:16px;z-index:20;background:var(--pink);color:#fff;padding:12px 16px;border-radius:8px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.page{background:var(--shell);border:1px solid #2b2b31;border-radius:20px;box-shadow:0 24px 70px #0009;margin:26px 122px 26px 38px;overflow:hidden}
-header{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:10;width:80px;background:#222228;border:1px solid #34343c;border-radius:20px;padding:18px 8px;text-align:center;box-shadow:0 16px 40px #0008}
+.page{background:var(--shell);border:1px solid #2b2b31;border-radius:20px;box-shadow:0 8px 28px #0006;margin:26px 122px 26px 38px;overflow:hidden}
+header{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:10;width:80px;background:#222228;border:1px solid #34343c;border-radius:20px;padding:18px 8px;text-align:center;box-shadow:0 6px 18px #0006}
 .nama{font-size:19px;font-weight:800;color:#fff;text-decoration:none;letter-spacing:-.04em}
 .nama b{color:var(--pink2)}
 .kerja,.samping{display:none}
 nav{display:grid;gap:8px;margin-top:22px}
 nav a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:6px 3px;border-radius:14px;color:var(--mut);font-size:11px;font-weight:700;line-height:1.25;text-decoration:none;transition:.2s}
-nav a:hover{background:#2e2e35;color:#fff;transform:translateX(-3px)}
-nav a[aria-current]{background:var(--pink);color:#fff;box-shadow:0 8px 22px #ec145f55}
+nav a:hover{background:#2e2e35;color:#fff}
+nav a[aria-current]{background:var(--pink);color:#fff}
 main{min-width:0;padding:0 64px 64px}
 .intro{min-height:calc(100vh - 52px);display:grid;grid-template-columns:minmax(320px,42%) minmax(0,1fr);gap:60px;align-items:center;padding:48px 0}
-.hero-gambar{position:relative;margin:0}
-.hero-gambar .utama{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top center;border:9px solid #f5f5f4;border-radius:14px;box-shadow:0 24px 55px #000a}
-.hero-gambar .kecil{position:absolute;right:-26px;bottom:-24px;width:58%;border:6px solid #f5f5f4;border-radius:10px;box-shadow:0 18px 40px #000b;transform:rotate(2deg)}
-.hero-gambar figcaption{display:none}
+.hero-gambar{margin:0}
+.hero-gambar img{display:block;width:100%;height:auto;border:1px solid #3a3a43;border-radius:8px}
+.hero-gambar figcaption{margin-top:10px;line-height:1.5}
 .hero-isi{text-align:center;max-width:720px;margin:auto}
 .kicker{color:var(--mut);font-size:15px;margin:0 0 8px}
 h1{color:#fff;font-size:clamp(52px,7vw,88px);line-height:1;letter-spacing:-.055em;margin:0}
@@ -38,7 +37,7 @@ h1 b{color:var(--pink2)}
 .intro p{max-width:62ch;margin:18px auto 0}
 .tombol{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
 .tombol a,.kaki a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;background:var(--pink);color:#fff;border-radius:7px;font-weight:750;text-decoration:none;transition:.2s}
-.tombol a:hover,.kaki a:hover{background:var(--pink2);transform:translateY(-2px)}
+.tombol a:hover,.kaki a:hover{background:var(--pink2)}
 .tombol a:last-child{background:transparent;border:1px solid var(--pink);color:#fff}
 h2{color:#fff;font-size:44px;line-height:1.15;letter-spacing:-.035em;text-align:center;margin:0 0 42px}
 h2::after{content:"";display:block;width:86px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--pink) 0 45%,transparent 45% 55%,var(--pink) 55%);margin:18px auto 0}
@@ -57,24 +56,25 @@ section{padding:84px 0 10px;scroll-margin-top:20px}
 .jalan small{display:block;color:var(--mut);font-size:13.5px;font-weight:400;margin:5px 0 16px}
 .cek{font-size:13px}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#777;margin-right:7px}
-.dot.on{background:var(--hijau);box-shadow:0 0 12px #39d35399}.dot.off{background:#ff6b6b}
+.dot.on{background:var(--hijau)}.dot.off{background:#ff6b6b}
 #project{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 #project>h2{grid-column:1/-1}
 .entry{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;overflow:hidden;transition:.25s}
-.entry:hover{transform:translateY(-4px);border-color:#4a4a54}
+.entry:hover{border-color:#4a4a54}
 .entry:first-of-type{grid-column:1/-1}
-.entry:first-of-type figure img{max-height:520px;object-fit:cover;object-position:top}
 .entry p{max-width:68ch}
 .kepala{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;justify-content:space-between}
 .meta{color:var(--pink2);text-transform:uppercase;letter-spacing:.07em}
 figure{margin:20px 0 8px}
-figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #3a3a43}
+figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #3a3a43}
 figcaption{margin-top:8px}
 .sempit{width:100%}
 .kaki{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;margin-top:20px}
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0}
 dt{color:#fff;font-weight:800;background:#292930;border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;padding:18px 18px 4px}
 dd{margin:-14px 0 0;background:#292930;border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;padding:4px 18px 18px;color:var(--teks);grid-row:2}
+.entry dl{grid-template-columns:1fr;gap:10px}
+.entry dd{grid-row:auto;margin-top:-10px}
 #sistem>p,#github>p{max-width:72ch;margin:auto;text-align:center}
 .total{color:var(--pink2)}
 .total small{font-size:14px;color:var(--mut);margin-left:8px}
@@ -99,15 +99,15 @@ footer a{display:inline-flex;min-height:44px;align-items:center}
 body::before{width:58vw;clip-path:polygon(0 0,100% 0,0 34%)}
 .page{margin:16px 16px 104px}
 header{left:12px;right:12px;top:auto;bottom:calc(12px + env(safe-area-inset-bottom));transform:none;width:auto;padding:8px;border-radius:18px}
-.nama{display:none}nav{grid-template-columns:repeat(4,1fr);margin:0}nav a{min-height:52px}nav a:hover{transform:none}
+.nama{display:none}nav{grid-template-columns:repeat(4,1fr);margin:0}nav a{min-height:52px}
 main{padding:0 34px 52px}
 .intro{min-height:0;grid-template-columns:1fr;gap:44px;padding:38px 0 58px}
-.hero-gambar{max-width:620px;width:100%;margin:auto}.hero-gambar .utama{height:auto}
+.hero-gambar{max-width:620px;width:100%;margin:auto}
 #project,.gh-grid{grid-template-columns:1fr}.entry:first-of-type{grid-column:auto}
 }
 @media(max-width:600px){
 main{padding:0 20px 44px}.page{margin:10px 10px 98px;border-radius:16px}
-.intro{padding-top:26px}.hero-gambar .utama{height:auto;border-width:6px}.hero-gambar .kecil{right:-4px;bottom:-18px}
+.intro{padding-top:26px}
 h2{font-size:34px}.peran{font-size:20px}
 .jalan ul,dl{grid-template-columns:1fr}dd{grid-row:auto;margin-top:-14px}
 section{padding-top:62px}.entry{padding:21px}.catatan{grid-template-columns:1fr}
