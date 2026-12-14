@@ -97,7 +97,7 @@ amatiMuncul([
   $(".hero-kanan"),
   ...$$(
     "h2,.unggulan,.bilah-hitam,.kartu,.baris,.sistem-grid,.panel-skill," +
-      ".catatan-kecil,.pengantar,#gh-panel,.catatan,.sumber,footer .dalam",
+      ".catatan-kecil,.pengantar,#gh-panel,.catatan,.catatan-teknis,.tentang-grid,.sumber,footer .dalam",
   ),
 ].filter(Boolean));
 
@@ -113,6 +113,9 @@ $$("[data-saring]").forEach((tombol) =>
       if (!el.hidden) el.classList.add("tampil", "beres");
     });
     $(".grid-kartu").hidden = mau === "pribadi";
+    $(".bilah-hitam").classList.toggle("sendiri", mau === "pribadi");
+    $("#label-saring").textContent =
+      mau === "pribadi" ? "Project pribadi" : "botdc.thormarket.site";
   }),
 );
 
@@ -127,7 +130,7 @@ const pengamat = new IntersectionObserver(
     }),
   { rootMargin: "-35% 0px -55%" },
 );
-["project", "sistem", "github", "catatan"].forEach((id) =>
+["tentang", "project", "sistem", "github", "catatan"].forEach((id) =>
   pengamat.observe(document.getElementById(id)),
 );
 

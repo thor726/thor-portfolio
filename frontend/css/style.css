@@ -354,3 +354,27 @@ html[data-tema="gelap"] ::selection{background:var(--ungu);color:#fff}
   .muncul{opacity:1;transform:none}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+
+/* tentang, rincian project, catatan teknis */
+.tentang{padding-bottom:56px}
+.tentang-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:52px;align-items:start}
+.tentang p{color:var(--isi);max-width:62ch}
+.tentang .besar{color:var(--tinta)}
+.kerja{list-style:none;margin:4px 0 0;padding:22px 24px;background:var(--kertas);
+  border:1px solid var(--garis);border-radius:9px;line-height:2.15;font-weight:700}
+.kerja li{border-bottom:1px solid var(--garis)}
+.kerja li:last-child{border-bottom:0}
+.rincian{margin-top:22px}
+.rincian summary{cursor:pointer;font-weight:900;min-height:44px;display:flex;align-items:center;
+  color:var(--kuning)}
+.rincian.terang-rincian summary{color:var(--ungu-tua)}
+html[data-tema="gelap"] .rincian.terang-rincian summary{color:var(--ungu-muda)}
+.rincian img{border-radius:7px;margin-top:14px;width:100%;height:auto}
+.kartu .chip{margin:2px 0 14px}
+.bilah-hitam.sendiri{border-radius:9px}
+.catatan-teknis{padding:4px 0 26px;border-bottom:1px solid var(--garis);margin-bottom:6px}
+.catatan-teknis h3{margin:14px 0 8px;font-size:20px;letter-spacing:-.01em}
+.catatan-teknis p{margin:0;color:var(--isi);max-width:68ch}
+@media (max-width:820px){.tentang-grid{grid-template-columns:1fr;gap:28px}}
+
+nav a{flex:none}

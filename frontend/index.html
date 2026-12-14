@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://me.thoragent.web.id/assets/images/og.png?v=20261214">
 <meta name="twitter:card" content="summary_large_image">
 <script src="/js/tema.js?v=20261214-2"></script>
-<link rel="stylesheet" href="/css/style.css?v=20261214-3">
+<link rel="stylesheet" href="/css/style.css?v=20261214-4">
 </head>
 <body>
 <div class="muat" id="muat" aria-hidden="true">
@@ -28,6 +28,7 @@
   <div class="dalam bar">
     <a class="nama" href="#" aria-label="thor, ke atas halaman">th<span>or</span></a>
     <nav aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
       <a href="#project">Project</a>
       <a href="#sistem">Server</a>
       <a href="#github">GitHub</a>
@@ -68,11 +69,31 @@
   <svg class="gelombang g-bawah" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path class="g1" d="M0,64 C240,110 420,8 720,34 C1020,60 1200,104 1440,48 L1440,110 L0,110 Z"/><path class="g2" d="M0,86 C260,40 480,104 760,78 C1040,52 1240,92 1440,70 L1440,110 L0,110 Z"/></svg>
 </section>
 
+<section id="tentang" class="bagian tentang">
+  <div class="dalam">
+    <h2><span>#</span> Tentang</h2>
+    <div class="tentang-grid">
+      <div>
+        <p class="besar gelap-teks">Saya thor. Saya membuat aplikasi web dan bot Discord, lalu menjalankan sendiri server di baliknya.</p>
+        <p>Project di halaman ini saya kerjakan dari kode sampai deployment: dashboard CHRONOS, layanan token AI, toko digital, AI agent untuk terminal, dan panel server Thor Cloud. Di luar kode, saya mengelola Linux dan jaringan MikroTik yang dipakai project-project itu.</p>
+        <p>Kontak publik saya lewat GitHub: <a href="https://github.com/thor726">github.com/thor726</a>.</p>
+      </div>
+      <ul class="kerja">
+        <li>Aplikasi web dan dashboard</li>
+        <li>Bot Discord</li>
+        <li>AI agent dan layanan token AI</li>
+        <li>Panel dan deployment server</li>
+        <li>Linux dan MikroTik</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="project" class="bagian">
   <div class="dalam">
     <h2><span>#</span> Project</h2>
 
-    <article class="unggulan">
+    <article class="unggulan" data-kelompok="publik">
       <div class="unggulan-teks">
         <h3>CHRONOS</h3>
         <p>Bot Discord untuk tiket, verifikasi, pengumuman, self roles, giveaway, dan polling. Pengaturannya lewat dashboard web, termasuk dari ponsel.</p>
@@ -80,13 +101,20 @@
         <ul class="chip"><li>discord.js</li><li>TypeScript</li><li>Node.js</li></ul>
         <p class="cek" data-cek="chronos"></p>
         <a class="tombol-gelap" href="https://botdc.thormarket.site">Buka dashboard</a>
+        <details class="rincian">
+          <summary>Rincian CHRONOS</summary>
+          <p>Masalahnya sederhana: mengatur bot dari perintah chat itu lambat, apalagi dari ponsel. Jadi botnya saya pasangkan dashboard web. Admin masuk dengan akun Discord dan hanya melihat server yang ia kelola.</p>
+          <p>Di dashboard ada tiket dengan transkrip, verifikasi, moderasi dan AutoMod, pengumuman, self roles, giveaway, polling, embed builder, leveling, dan statistik server. Member dan channel dipilih dari daftar, tidak perlu menyalin ID.</p>
+          <p>Botnya discord.js di Node.js, dashboard-nya TypeScript. Keduanya bicara lewat API bot, dan pengaturan tiap server Discord terpisah.</p>
+          <img src="/assets/images/chronos-modul.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Daftar modul CHRONOS di halaman publiknya: moderasi, tiket, leveling, giveaway, otomasi, dan kontrol per server">
+        </details>
       </div>
       <figure>
         <img src="/assets/images/chronos.jpg?v=20261213-2" width="1280" height="1165" alt="Tangkapan layar halaman publik CHRONOS, termasuk daftar modul botnya">
       </figure>
     </article>
     <div class="bilah-hitam">
-      <span>botdc.thormarket.site</span>
+      <span id="label-saring">botdc.thormarket.site</span>
       <div class="tab" role="group" aria-label="Saring project di bawah">
         <button type="button" data-saring="semua" aria-pressed="true">Semua</button>
         <button type="button" data-saring="publik" aria-pressed="false">Publik</button>
@@ -100,6 +128,7 @@
         <div class="kartu-isi">
           <h3>ThorHub LLM</h3>
           <p>Endpoint token AI yang kompatibel dengan OpenAI. Pembayaran QRIS, API key, kuota, masa aktif, dan top-up dikelola dari situsnya.</p>
+          <ul class="chip"><li>Node.js</li><li>SQLite</li><li>QRIS</li></ul>
           <p class="cek" data-cek="llm"></p>
           <div class="kartu-kaki"><span>llm.thormarket.site</span><a href="https://llm.thormarket.site">Buka</a></div>
         </div>
@@ -110,6 +139,7 @@
         <div class="kartu-isi">
           <h3>Thor Market</h3>
           <p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis.</p>
+          <ul class="chip"><li>Web</li><li>QRIS</li></ul>
           <p class="cek" data-cek="market"></p>
           <div class="kartu-kaki"><span>www.thormarket.site</span><a href="https://www.thormarket.site">Buka</a></div>
         </div>
@@ -117,10 +147,13 @@
 
       <article class="kartu kartu-kode" data-kelompok="publik">
         <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>thor-agent</span></div>
-        <pre><code><span class="t-ungu">$</span> thor</code></pre>
+        <pre><code><span class="t-ungu">$</span> thor
+<span class="t-ungu">$</span> thor model
+<span class="t-ungu">$</span> thor tools</code></pre>
         <div class="kartu-isi polos">
           <h3>Thor Agent</h3>
-          <p>AI agent untuk terminal. Kodenya publik di GitHub.</p>
+          <p>AI agent yang jalan di terminal. Modelnya bisa diganti tanpa ubah kode, ada memori dan skills, jadwal otomasi, subagent, dan gateway ke Discord dan Telegram.</p>
+          <ul class="chip"><li>Python</li><li>CLI</li><li>MIT</li></ul>
           <div class="kartu-kaki"><span>github.com/thor726</span><a href="https://github.com/thor726/Thor-agent">Repositori</a></div>
         </div>
       </article>
@@ -130,8 +163,14 @@
       <div>
         <p class="label gelap">Panel pribadi</p>
         <h3>Thor Cloud</h3>
-        <p>Panel Rust untuk deploy project, log, .env, terminal, dan database. Saya pakai dari desktop maupun ponsel untuk mengelola project di server.</p>
+        <p>Panel Rust untuk mengelola project di server dari desktop maupun ponsel: deploy, log, .env, terminal, database, dan domain dalam satu tempat.</p>
         <ul class="chip chip-ungu"><li>Rust</li><li>Linux</li><li>systemd</li></ul>
+        <details class="rincian terang-rincian">
+          <summary>Rincian Thor Cloud</summary>
+          <p>Saya buat supaya deploy project tidak perlu SSH setiap kali. Dari panel ini saya deploy situs statis dan aplikasi Node, Python, PHP, Go, Rust, Ruby, atau Java, dari GitHub maupun berkas ZIP.</p>
+          <p>Tiap project punya tab log build dan log jalan, editor kode, .env, terminal, data, dan pengaturan. Database-nya bisa SQLite, PostgreSQL, MariaDB, atau Redis, lengkap dengan backup dan pulihkan. Subdomain juga ditambah dari panel yang sama.</p>
+          <p>Portofolio ini salah satu project yang jalan lewat Thor Cloud.</p>
+        </details>
       </div>
       <div class="jendela terminal kecil">
         <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>thor-cloud</span></div>
@@ -189,6 +228,11 @@ MikroTik · Tailscale</code></pre>
 <section id="catatan" class="bagian catatan-bagian">
   <div class="dalam sempit">
     <h2><span>#</span> Catatan</h2>
+    <article class="catatan-teknis">
+      <span class="tanggal">14 Des 2026</span>
+      <h3>GitHub di halaman ini diambil backend, bukan widget</h3>
+      <p>Grafik kontribusi di atas tidak memakai widget pihak ketiga. Backend Node.js halaman ini mengambil data publik thor726 dari GitHub, merapikannya, menyimpannya di cache lima menit, lalu mengirimnya ke frontend untuk digambar jadi grafik. Tanpa token, dan yang tampil hanya data publik: kontribusi, repositori publik, dan aktivitas terakhir. Kalau GitHub sedang tidak bisa diambil, halaman tetap jalan dan tautan profilnya tetap ada.</p>
+    </article>
     <div class="catatan"><span class="tanggal">13 Des 2026</span>
     <p>Halaman ini pindah ke me.thoragent.web.id dan datanya terhubung ke GitHub.</p></div>
     <div class="catatan"><span class="tanggal">11 Des 2026</span>
@@ -217,6 +261,6 @@ MikroTik · Tailscale</code></pre>
   </div>
 </footer>
 
-<script src="/js/main.js?v=20261214-3" defer></script>
+<script src="/js/main.js?v=20261214-4" defer></script>
 </body>
 </html>
