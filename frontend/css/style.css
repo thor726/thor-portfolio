@@ -378,3 +378,14 @@ html[data-tema="gelap"] .rincian.terang-rincian summary{color:var(--ungu-muda)}
 @media (max-width:820px){.tentang-grid{grid-template-columns:1fr;gap:28px}}
 
 nav a{flex:none}
+
+/* rincian di kartu gelap dan eksperimen */
+.kartu .rincian{margin:2px 0 6px;width:100%}
+.kartu .rincian a{color:var(--ungu-muda);overflow-wrap:anywhere}
+.kartu .rincian code{font:13px var(--mono);color:var(--kuning)}
+.eksperimen-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.eksperimen{background:var(--kertas);border:1px solid var(--garis);border-radius:9px;padding:26px 28px}
+.eksperimen h3{margin:0 0 10px;font-size:19px;letter-spacing:-.01em}
+.eksperimen p{margin:0 0 16px;color:var(--isi);font-size:15.5px}
+.eksperimen a{font-weight:800;min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:820px){.eksperimen-grid{grid-template-columns:1fr}}

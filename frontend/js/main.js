@@ -97,7 +97,7 @@ amatiMuncul([
   $(".hero-kanan"),
   ...$$(
     "h2,.unggulan,.bilah-hitam,.kartu,.baris,.sistem-grid,.panel-skill," +
-      ".catatan-kecil,.pengantar,#gh-panel,.catatan,.catatan-teknis,.tentang-grid,.sumber,footer .dalam",
+      ".catatan-kecil,.pengantar,#gh-panel,.catatan,.catatan-teknis,.eksperimen,.tentang-grid,.sumber,footer .dalam",
   ),
 ].filter(Boolean));
 

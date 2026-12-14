@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>thor | Web, Server, dan Jaringan</title>
-<meta name="description" content="Portofolio thor: aplikasi web, bot Discord, panel server, Linux, dan jaringan MikroTik.">
+<meta name="description" content="Portofolio thor: aplikasi web, bot Discord, layanan token AI, AI agent, panel server, Linux, dan jaringan MikroTik.">
 <link rel="canonical" href="https://me.thoragent.web.id/">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#5b21b6">
@@ -13,9 +13,16 @@
 <meta property="og:description" content="Project web, bot Discord, layanan token AI, toko digital, dan AI agent, beserta server Linux dan jaringan MikroTik yang saya kelola.">
 <meta property="og:url" content="https://me.thoragent.web.id/">
 <meta property="og:image" content="https://me.thoragent.web.id/assets/images/og.png?v=20261214">
+<meta property="og:site_name" content="thor">
+<meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="thor | Web, Server, dan Jaringan">
+<meta name="twitter:description" content="Project web, bot Discord, layanan token AI, toko digital, dan AI agent, beserta server Linux dan jaringan MikroTik yang saya kelola.">
+<meta name="twitter:image" content="https://me.thoragent.web.id/assets/images/og.png?v=20261214">
+<link rel="alternate" type="application/atom+xml" title="Catatan thor" href="/feed.xml">
+<link rel="manifest" href="/manifest.webmanifest">
 <script src="/js/tema.js?v=20261214-2"></script>
-<link rel="stylesheet" href="/css/style.css?v=20261214-5">
+<link rel="stylesheet" href="/css/style.css?v=20261214-6">
 </head>
 <body>
 <div class="muat" id="muat" aria-hidden="true">
@@ -47,7 +54,7 @@
   <div class="dalam hero-grid">
     <div class="hero-teks">
       <h1>Halo, saya thor.</h1>
-      <p class="peran">Saya membuat CHRONOS, ThorHub LLM, Thor Market, dan Thor Cloud.</p>
+      <p class="peran">Saya membuat CHRONOS, ThorHub LLM, Thor Market, Thor Agent, dan Thor Cloud.</p>
       <p>Server Linux dan jaringan MikroTik untuk project-project itu saya kelola sendiri. Alamat publiknya ada di bawah.</p>
       <div class="tombol">
         <a class="utama" href="#project">Lihat project</a>
@@ -115,7 +122,7 @@
     </article>
     <div class="bilah-hitam">
       <span id="label-saring">botdc.thormarket.site</span>
-      <div class="tab" role="group" aria-label="Saring project di bawah">
+      <div class="tab" role="group" aria-label="Saring project">
         <button type="button" data-saring="semua" aria-pressed="true">Semua</button>
         <button type="button" data-saring="publik" aria-pressed="false">Publik</button>
         <button type="button" data-saring="pribadi" aria-pressed="false">Pribadi</button>
@@ -130,6 +137,12 @@
           <p>Endpoint token AI yang kompatibel dengan OpenAI. Pembayaran QRIS, API key, kuota, masa aktif, dan top-up dikelola dari situsnya.</p>
           <ul class="chip"><li>Node.js</li><li>SQLite</li><li>QRIS</li></ul>
           <p class="cek" data-cek="llm"></p>
+          <details class="rincian">
+            <summary>Rincian ThorHub LLM</summary>
+            <p>Awalnya karena tiap aplikasi AI minta akun dan key sendiri-sendiri. ThorHub membuat satu endpoint yang kompatibel dengan OpenAI, jadi SDK yang sudah dipakai tinggal diarahkan ke sini dan modelnya dipilih dari katalog.</p>
+            <p>Pembeli memilih paket token, membayar QRIS, lalu API key-nya aktif otomatis. Tiap key punya kuota dan masa aktif sendiri, pemakaiannya bisa dipantau di portal member, dan top-up masuk ke key yang sama. Waktu di situs mengikuti zona perangkat pembeli.</p>
+            <p>Backend-nya Node.js dengan SQLite. Dokumentasi dan katalog modelnya terbuka di situs yang sama.</p>
+          </details>
           <div class="kartu-kaki"><span>llm.thormarket.site</span><a href="https://llm.thormarket.site">Buka</a></div>
         </div>
       </article>
@@ -141,6 +154,11 @@
           <p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis.</p>
           <ul class="chip"><li>Web</li><li>QRIS</li></ul>
           <p class="cek" data-cek="market"></p>
+          <details class="rincian">
+            <summary>Rincian Thor Market</summary>
+            <p>Tokonya saya buat supaya pesanan tidak lagi dicatat manual di chat. Pembeli memilih produk dan durasinya dari katalog, membayar QRIS, lalu pembayaran yang masuk terkonfirmasi otomatis.</p>
+            <p>Pesanan bisa dilacak dari situsnya, ada riwayat, perpanjang dan reset key, referral, dan FAQ. Admin tinggal memproses yang sudah lunas.</p>
+          </details>
           <div class="kartu-kaki"><span>www.thormarket.site</span><a href="https://www.thormarket.site">Buka</a></div>
         </div>
       </article>
@@ -154,6 +172,12 @@
           <h3>Thor Agent</h3>
           <p>AI agent yang jalan di terminal. Modelnya bisa diganti tanpa ubah kode, ada memori dan skills, jadwal otomasi, subagent, dan gateway ke Discord dan Telegram.</p>
           <ul class="chip"><li>Python</li><li>CLI</li><li>MIT</li></ul>
+          <details class="rincian">
+            <summary>Rincian Thor Agent</summary>
+            <p>Agent yang saya pakai dan kembangkan sendiri, terbuka di GitHub dengan lisensi MIT. Jalan di terminal Linux, macOS, atau WSL2, dan modelnya bisa diganti lewat <code>thor model</code> tanpa mengubah kode, termasuk memakai ThorHub.</p>
+            <p>Isinya antarmuka terminal penuh, memori dan skills yang bertambah dari pemakaian, pencarian percakapan lama, jadwal otomasi, subagent untuk kerja paralel, dan gateway ke Discord dan Telegram dari satu proses.</p>
+            <p>Dokumentasinya ada di <a href="https://thor726.github.io/Thor-agent/docs/">thor726.github.io/Thor-agent/docs</a>.</p>
+          </details>
           <div class="kartu-kaki"><span>github.com/thor726</span><a href="https://github.com/thor726/Thor-agent">Repositori</a></div>
         </div>
       </article>
@@ -203,9 +227,9 @@ MikroTik · Tailscale</code></pre>
     </div>
 
     <div class="panel-skill">
-      <div><h3>Web</h3><ul><li>TypeScript</li><li>Node.js</li><li>HTML, CSS, JavaScript</li></ul></div>
+      <div><h3>Web</h3><ul><li>TypeScript</li><li>Node.js</li><li>HTML, CSS, JavaScript</li><li>SQLite</li></ul></div>
       <div><h3>Bot dan agent</h3><ul><li>discord.js</li><li>Python</li><li>Webhook pembayaran</li></ul></div>
-      <div><h3>Server</h3><ul><li>Arch Linux</li><li>systemd</li><li>nginx</li><li>Rust</li></ul></div>
+      <div><h3>Server</h3><ul><li>Arch Linux</li><li>systemd</li><li>nginx</li><li>Rust</li><li>Git dan GitHub</li></ul></div>
       <div><h3>Jaringan</h3><ul><li>MikroTik</li><li>Tailscale</li><li>Cloudflare Tunnel</li><li>DNS</li></ul></div>
     </div>
   </div>
@@ -225,6 +249,24 @@ MikroTik · Tailscale</code></pre>
   </div>
 </section>
 
+<section id="eksperimen" class="bagian">
+  <div class="dalam">
+    <h2><span>#</span> Eksperimen</h2>
+    <div class="eksperimen-grid">
+      <article class="eksperimen">
+        <h3>Halaman ini</h3>
+        <p>Frontend HTML, CSS, dan JavaScript dengan backend Node.js, di-deploy lewat Thor Cloud. Grafik GitHub dan status layanan diambil backend sendiri, tema terang-gelapnya tersimpan di perangkat, dan kodenya terbuka.</p>
+        <a href="https://github.com/thor726/thor-portfolio">Repositori thor-portfolio</a>
+      </article>
+      <article class="eksperimen">
+        <h3>Rich Presence Thor Agent</h3>
+        <p>Status Discord "Playing Thor Agent" yang jalan dari server yang sama.</p>
+        <a href="https://github.com/thor726/Thor-agent">Repositori Thor Agent</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="catatan" class="bagian catatan-bagian">
   <div class="dalam sempit">
     <h2><span>#</span> Catatan</h2>
@@ -232,6 +274,16 @@ MikroTik · Tailscale</code></pre>
       <span class="tanggal">14 Des 2026</span>
       <h3>GitHub di halaman ini diambil backend, bukan widget</h3>
       <p>Grafik kontribusi di atas tidak memakai widget pihak ketiga. Backend Node.js halaman ini mengambil data publik thor726 dari GitHub, merapikannya, menyimpannya di cache lima menit, lalu mengirimnya ke frontend untuk digambar jadi grafik. Tanpa token, dan yang tampil hanya data publik: kontribusi, repositori publik, dan aktivitas terakhir. Kalau GitHub sedang tidak bisa diambil, halaman tetap jalan dan tautan profilnya tetap ada.</p>
+    </article>
+    <article class="catatan-teknis">
+      <span class="tanggal">14 Des 2026</span>
+      <h3>Status di atas dicek, bukan ditulis tangan</h3>
+      <p>Titik online di terminal halaman ini datang dari backend yang membuka alamat publik CHRONOS, ThorHub LLM, dan Thor Market, lalu menyimpan hasilnya di cache lima menit. Jadi yang tampil keadaan terakhir yang benar-benar dicek, lengkap dengan jam pemeriksaannya, bukan label yang saya tulis sekali lalu dibiarkan.</p>
+    </article>
+    <article class="catatan-teknis">
+      <span class="tanggal">11 Des 2026</span>
+      <h3>Pembayaran QRIS tanpa menunggu admin</h3>
+      <p>Di Thor Market dan ThorHub LLM, pembayaran QRIS yang masuk dicocokkan otomatis dengan pesanannya. Begitu cocok, pesanan ditandai selesai dan API key ThorHub langsung aktif. Admin tidak perlu memeriksa bukti transfer satu-satu, dan pembeli tidak menunggu jam kerja.</p>
     </article>
     <div class="catatan"><span class="tanggal">13 Des 2026</span>
     <p>Halaman ini pindah ke me.thoragent.web.id dan datanya terhubung ke GitHub.</p></div>
@@ -255,12 +307,14 @@ MikroTik · Tailscale</code></pre>
         <li><a href="https://botdc.thormarket.site">CHRONOS</a></li>
         <li><a href="https://llm.thormarket.site">ThorHub LLM</a></li>
         <li><a href="https://www.thormarket.site">Thor Market</a></li>
+        <li><a href="https://github.com/thor726/Thor-agent">Thor Agent</a></li>
+        <li><a href="/feed.xml">Feed catatan</a></li>
       </ul>
     </div>
     <p class="hak">thor</p>
   </div>
 </footer>
 
-<script src="/js/main.js?v=20261214-4" defer></script>
+<script src="/js/main.js?v=20261214-5" defer></script>
 </body>
 </html>

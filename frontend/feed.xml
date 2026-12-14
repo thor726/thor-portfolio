@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="id">
+  <title>Catatan thor</title>
+  <subtitle>Catatan teknis dari project thor: web, bot Discord, layanan token AI, dan server Linux.</subtitle>
+  <link href="https://me.thoragent.web.id/feed.xml" rel="self"/>
+  <link href="https://me.thoragent.web.id/#catatan"/>
+  <id>https://me.thoragent.web.id/feed.xml</id>
+  <updated>2026-12-14T00:00:00+07:00</updated>
+  <author><name>thor</name><uri>https://github.com/thor726</uri></author>
+  <entry>
+    <title>GitHub di halaman ini diambil backend, bukan widget</title>
+    <link href="https://me.thoragent.web.id/#catatan"/>
+    <id>https://me.thoragent.web.id/#catatan-github-backend</id>
+    <updated>2026-12-14T00:00:00+07:00</updated>
+    <summary>Grafik kontribusi di portofolio ini tidak memakai widget pihak ketiga. Backend Node.js mengambil data publik thor726 dari GitHub, merapikannya, menyimpannya di cache lima menit, lalu mengirimnya ke frontend. Tanpa token, dan yang tampil hanya data publik.</summary>
+  </entry>
+  <entry>
+    <title>Status di atas dicek, bukan ditulis tangan</title>
+    <link href="https://me.thoragent.web.id/#catatan"/>
+    <id>https://me.thoragent.web.id/#catatan-status</id>
+    <updated>2026-12-14T00:00:00+07:00</updated>
+    <summary>Titik online di terminal halaman ini datang dari backend yang membuka alamat publik CHRONOS, ThorHub LLM, dan Thor Market, lalu menyimpan hasilnya di cache lima menit.</summary>
+  </entry>
+  <entry>
+    <title>Pembayaran QRIS tanpa menunggu admin</title>
+    <link href="https://me.thoragent.web.id/#catatan"/>
+    <id>https://me.thoragent.web.id/#catatan-qris</id>
+    <updated>2026-12-11T00:00:00+07:00</updated>
+    <summary>Di Thor Market dan ThorHub LLM, pembayaran QRIS yang masuk dicocokkan otomatis dengan pesanannya. Begitu cocok, pesanan ditandai selesai dan API key ThorHub langsung aktif.</summary>
+  </entry>
+</feed>
