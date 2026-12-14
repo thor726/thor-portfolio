@@ -53,3 +53,12 @@ GITHUB_USERNAME, GITHUB_REPOS, dan CACHE_SECONDS mengatur data GitHub.
 CHRONOS_URL, MARKET_URL, dan LLM_URL mengatur tautan serta pemeriksaan status.
 Nilai yang tidak valid diganti nilai bawaan. Teks halaman tetap di frontend.
 PORT dan HOST diatur Thor Cloud. Restart layanan setelah mengubah konfigurasi.
+
+## Backend Rust
+
+Yang jalan sekarang backend-rust: satu file Rust tanpa crate tambahan,
+frontend dan .env yang sama, HTTPS keluar lewat curl sistem. Backend
+Node di backend/ sengaja tetap ada buat jalan balik.
+
+Build-nya: masuk backend-rust, jalankan cargo build --release.
+Binary-nya di target/release/thor-portfolio, folder target tidak masuk git.
