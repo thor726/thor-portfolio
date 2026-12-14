@@ -1,6 +1,6 @@
 # thor-portfolio
 
-Portofolio saya. Satu halaman, jalan di server kecil saya sendiri.
+Portofolio thor: project web, bot Discord, ThorHub LLM, Thor Market, Thor Cloud, dan GitHub.
 
 ## Struktur
 
