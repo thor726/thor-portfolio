@@ -46,6 +46,9 @@ fetch("/api/status")
       $$(`[data-dot="${s.id}"]`).forEach((el) =>
         el.classList.add(s.online ? "on" : "off"),
       );
+      $$(`[data-ringkas="${s.id}"]`).forEach(
+        (el) => (el.textContent = s.online ? "online" : "belum terkonfirmasi"),
+      );
       $$(`[data-cek="${s.id}"]`).forEach(
         (el) =>
           (el.textContent =
@@ -61,7 +64,7 @@ fetch("/api/status")
   .catch(() => {});
 
 function grafik(days) {
-  const warna = ["#303038", "#0e4429", "#006d32", "#26a641", "#39d353"];
+  const warna = ["#e4def5", "#c4b5fd", "#8b5cf6", "#6d28d9", "#3b0764"];
   const awal = new Date(days[0].d + "T00:00:00Z");
   awal.setUTCDate(awal.getUTCDate() - awal.getUTCDay());
   const sel = 13,
@@ -80,7 +83,7 @@ function grafik(days) {
       bulanLalu = t.getUTCMonth();
       terakhir = minggu;
       bulan +=
-        `<text x="${minggu * langkah}" y="14" fill="#a8a8b0" font-size="12">` +
+        `<text x="${minggu * langkah}" y="14" fill="#5f5875" font-size="12">` +
         t.toLocaleDateString("id-ID", { month: "short", timeZone: "UTC" }) +
         `</text>`;
     }
@@ -102,11 +105,11 @@ fetch("/api/github")
       `<p class="sr">Grafik kontribusi GitHub setahun terakhir, total ${d.total} kontribusi.</p>
 <div class="graph">${grafik(d.days)}</div>
 <div class="legend"><span>Sedikit</span>${[
-        "#303038",
-        "#0e4429",
-        "#006d32",
-        "#26a641",
-        "#39d353",
+        "#e4def5",
+        "#c4b5fd",
+        "#8b5cf6",
+        "#6d28d9",
+        "#3b0764",
       ]
         .map((c) => `<i style="background:${c}"></i>`)
         .join("")}<span>Banyak</span>
