@@ -14,9 +14,14 @@
 <meta property="og:url" content="https://me.thoragent.web.id/">
 <meta property="og:image" content="https://me.thoragent.web.id/assets/images/og.png?v=20261214">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/css/style.css?v=20261214">
+<script src="/js/tema.js?v=20261214-2"></script>
+<link rel="stylesheet" href="/css/style.css?v=20261214-2">
 </head>
 <body>
+<div class="muat" id="muat" aria-hidden="true">
+  <p class="muat-nama">th<span>or</span></p>
+  <p class="muat-pesan">memuat portofolio</p>
+</div>
 <a class="skip" href="#isi">Lewati ke isi</a>
 
 <header>
@@ -28,6 +33,10 @@
       <a href="#github">GitHub</a>
       <a href="#catatan">Catatan</a>
     </nav>
+    <button class="tema" id="tombol-tema" type="button" aria-label="Ganti ke tema gelap" aria-pressed="false">
+      <svg class="ikon-matahari" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg>
+      <svg class="ikon-bulan" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8.5 8.5 0 1 1 8.8 4a6.8 6.8 0 0 0 11.2 11.2Z"/></svg>
+    </button>
   </div>
 </header>
 
@@ -85,10 +94,17 @@ thor-market  thor-agent
         <span class="badge-tanggal">13 Des 2026</span>
       </figure>
     </article>
-    <div class="bilah-hitam"><span>Halaman publik CHRONOS, tangkapan layar asli</span><span class="tab-aktif">Publik</span><span>Pribadi di bawah</span></div>
+    <div class="bilah-hitam">
+      <span>Halaman publik CHRONOS, tangkapan layar asli</span>
+      <div class="tab" role="group" aria-label="Saring project di bawah">
+        <button type="button" data-saring="semua" aria-pressed="true">Semua</button>
+        <button type="button" data-saring="publik" aria-pressed="false">Publik</button>
+        <button type="button" data-saring="pribadi" aria-pressed="false">Pribadi</button>
+      </div>
+    </div>
 
     <div class="grid-kartu">
-      <article class="kartu">
+      <article class="kartu" data-kelompok="publik">
         <img src="/assets/images/llm.jpg?v=20261213" width="1280" height="788" loading="lazy" decoding="async" alt="Tangkapan layar beranda ThorHub, layanan token AI">
         <div class="kartu-isi">
           <span class="badge">2026</span>
@@ -99,7 +115,7 @@ thor-market  thor-agent
         </div>
       </article>
 
-      <article class="kartu">
+      <article class="kartu" data-kelompok="publik">
         <img src="/assets/images/market.jpg?v=20261213-2" width="1280" height="485" loading="lazy" decoding="async" alt="Tangkapan layar beranda Thor Market dengan navigasi toko">
         <div class="kartu-isi">
           <span class="badge">2026</span>
@@ -110,7 +126,7 @@ thor-market  thor-agent
         </div>
       </article>
 
-      <article class="kartu kartu-kode">
+      <article class="kartu kartu-kode" data-kelompok="publik">
         <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>thor-agent</span></div>
         <pre><code><span class="t-ungu">$</span> thor
 <span class="t-redup"># agent jalan dari terminal,
@@ -124,7 +140,7 @@ thor-market  thor-agent
       </article>
     </div>
 
-    <article class="baris">
+    <article class="baris" data-kelompok="pribadi">
       <div>
         <p class="label gelap">Pribadi · di belakang login</p>
         <h3>Thor Cloud</h3>
@@ -222,6 +238,6 @@ akses     <span class="t-kuning">login saja</span></code></pre>
   </div>
 </footer>
 
-<script src="/js/main.js?v=20261214" defer></script>
+<script src="/js/main.js?v=20261214-2" defer></script>
 </body>
 </html>
