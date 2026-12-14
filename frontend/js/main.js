@@ -204,8 +204,7 @@ fetch("/api/github")
 <span style="margin-left:auto">${aktif} hari dengan kontribusi · data diambil ${kapan(d.fetchedAt)}</span></div>`;
     const grafikEl = $(".graph");
     grafikEl.scrollLeft = grafikEl.scrollWidth;
-    $("#gh-repos").innerHTML = `<h3 class="mid">Repositori pilihan</h3>
-<p class="mut">Beberapa repositori publik. Daftar lengkap tersedia di profil GitHub.</p>
+    $("#gh-repos").innerHTML = `<h3 class="mid">Repositori</h3>
 <div class="gh-grid">${d.repos
       .map(
         (r) => `<article class="repo">
@@ -217,8 +216,7 @@ fetch("/api/github")
       .join("")}</div>`;
     if (d.activity.length)
       $("#gh-activity").innerHTML =
-        `<h3 class="mid">Aktivitas publik terakhir</h3>
-<p class="mut">Data berasal dari aktivitas publik GitHub dan dapat muncul dengan jeda.</p>
+        `<h3 class="mid">Aktivitas terakhir</h3>
 <div class="panel" style="margin-top:18px"><ul class="acts">${d.activity
           .map(
             (e) =>

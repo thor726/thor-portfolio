@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://me.thoragent.web.id/assets/images/og.png?v=20261214">
 <meta name="twitter:card" content="summary_large_image">
 <script src="/js/tema.js?v=20261214-2"></script>
-<link rel="stylesheet" href="/css/style.css?v=20261214-2">
+<link rel="stylesheet" href="/css/style.css?v=20261214-3">
 </head>
 <body>
 <div class="muat" id="muat" aria-hidden="true">
@@ -45,10 +45,9 @@
 <section class="hero">
   <div class="dalam hero-grid">
     <div class="hero-teks">
-      <p class="status-awal"><i class="titik-hidup" aria-hidden="true"></i> Server jalan, project dirawat sendiri</p>
       <h1>Halo, saya thor.</h1>
-      <p class="peran">Saya membuat aplikasi web dan bot Discord, lalu <mark>menjalankannya di server sendiri.</mark></p>
-      <p>Sebagian besar yang ada di halaman ini hidup di satu server Linux kecil di rumah, jaringannya diatur MikroTik. Yang publik bisa dibuka langsung. Yang pribadi saya ceritakan fiturnya saja, tanpa membuka akses atau data di dalamnya.</p>
+      <p class="peran">Saya membuat CHRONOS, ThorHub LLM, Thor Market, dan Thor Cloud.</p>
+      <p>Server Linux dan jaringan MikroTik untuk project-project itu saya kelola sendiri. Alamat publiknya ada di bawah.</p>
       <div class="tombol">
         <a class="utama" href="#project">Lihat project</a>
         <a class="kedua" href="https://github.com/thor726">github.com/thor726</a>
@@ -57,18 +56,12 @@
 
     <div class="hero-kanan" aria-hidden="false">
       <div class="jendela terminal">
-        <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>thor@server: ~/project</span></div>
-        <pre><code><span class="t-ungu">$</span> ls project/
-chronos  thor-cloud  thorhub-llm
-thor-market  thor-agent
-
-<span class="t-ungu">$</span> cek --layanan-publik</code></pre>
+        <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>status layanan</span></div>
         <ul class="cek-terminal">
           <li><i class="dot" data-dot="chronos"></i>botdc.thormarket.site <span data-ringkas="chronos">dicek…</span></li>
           <li><i class="dot" data-dot="llm"></i>llm.thormarket.site <span data-ringkas="llm">dicek…</span></li>
           <li><i class="dot" data-dot="market"></i>www.thormarket.site <span data-ringkas="market">dicek…</span></li>
         </ul>
-        <pre><code><span class="t-ungu">$</span> <span class="kursor"></span></code></pre>
       </div>
     </div>
   </div>
@@ -77,25 +70,23 @@ thor-market  thor-agent
 
 <section id="project" class="bagian">
   <div class="dalam">
-    <h2><span>#</span> Project <small>· yang masih jalan dan saya rawat</small></h2>
+    <h2><span>#</span> Project</h2>
 
     <article class="unggulan">
       <div class="unggulan-teks">
-        <p class="label">Project utama</p>
         <h3>CHRONOS</h3>
-        <p>Bot Discord dengan dashboard web. Tiket, verifikasi, pengumuman, self roles, giveaway, dan polling diatur dari browser, termasuk dari ponsel. Setiap server hanya bisa melihat dan mengubah konfigurasinya sendiri, jadi satu server tidak bisa mengintip pengaturan server lain.</p>
-        <p>Dashboard-nya sempat hilang source-nya, lalu saya tulis ulang dengan TypeScript dan disinkronkan lagi dengan botnya pada 11 Desember 2026.</p>
+        <p>Bot Discord untuk tiket, verifikasi, pengumuman, self roles, giveaway, dan polling. Pengaturannya lewat dashboard web, termasuk dari ponsel.</p>
+        <p>Dashboard TypeScript-nya disinkronkan dengan bot pada 11 Desember 2026. Konfigurasi tiap server Discord terpisah.</p>
         <ul class="chip"><li>discord.js</li><li>TypeScript</li><li>Node.js</li></ul>
         <p class="cek" data-cek="chronos"></p>
         <a class="tombol-gelap" href="https://botdc.thormarket.site">Buka dashboard</a>
       </div>
       <figure>
         <img src="/assets/images/chronos.jpg?v=20261213-2" width="1280" height="1165" alt="Tangkapan layar halaman publik CHRONOS, termasuk daftar modul botnya">
-        <span class="badge-tanggal">13 Des 2026</span>
       </figure>
     </article>
     <div class="bilah-hitam">
-      <span>Halaman publik CHRONOS, tangkapan layar asli</span>
+      <span>botdc.thormarket.site</span>
       <div class="tab" role="group" aria-label="Saring project di bawah">
         <button type="button" data-saring="semua" aria-pressed="true">Semua</button>
         <button type="button" data-saring="publik" aria-pressed="false">Publik</button>
@@ -107,53 +98,48 @@ thor-market  thor-agent
       <article class="kartu" data-kelompok="publik">
         <img src="/assets/images/llm.jpg?v=20261213" width="1280" height="788" loading="lazy" decoding="async" alt="Tangkapan layar beranda ThorHub, layanan token AI">
         <div class="kartu-isi">
-          <span class="badge">2026</span>
           <h3>ThorHub LLM</h3>
-          <p>Layanan token AI, satu endpoint yang kompatibel dengan OpenAI. Bayar lewat QRIS, API key aktif otomatis, kuota dan masa aktif dicatat per key.</p>
+          <p>Endpoint token AI yang kompatibel dengan OpenAI. Pembayaran QRIS, API key, kuota, masa aktif, dan top-up dikelola dari situsnya.</p>
           <p class="cek" data-cek="llm"></p>
-          <div class="kartu-kaki"><span>API · QRIS · kuota token</span><a href="https://llm.thormarket.site">Buka</a></div>
+          <div class="kartu-kaki"><span>llm.thormarket.site</span><a href="https://llm.thormarket.site">Buka</a></div>
         </div>
       </article>
 
       <article class="kartu" data-kelompok="publik">
         <img src="/assets/images/market.jpg?v=20261213-2" width="1280" height="485" loading="lazy" decoding="async" alt="Tangkapan layar beranda Thor Market dengan navigasi toko">
         <div class="kartu-isi">
-          <span class="badge">2026</span>
           <h3>Thor Market</h3>
-          <p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis. Antarmuka pembeli dipisahkan dari pengelolaan pesanan.</p>
+          <p>Toko layanan digital dengan katalog, pesanan, dan pembayaran QRIS otomatis.</p>
           <p class="cek" data-cek="market"></p>
-          <div class="kartu-kaki"><span>katalog · pesanan · QRIS</span><a href="https://www.thormarket.site">Buka</a></div>
+          <div class="kartu-kaki"><span>www.thormarket.site</span><a href="https://www.thormarket.site">Buka</a></div>
         </div>
       </article>
 
       <article class="kartu kartu-kode" data-kelompok="publik">
         <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>thor-agent</span></div>
-        <pre><code><span class="t-ungu">$</span> thor
-<span class="t-redup"># agent jalan dari terminal,
-# kodenya terbuka di GitHub</span></code></pre>
+        <pre><code><span class="t-ungu">$</span> thor</code></pre>
         <div class="kartu-isi polos">
-          <span class="badge">repo publik</span>
           <h3>Thor Agent</h3>
-          <p>AI agent yang dijalankan dari terminal. Cara kerjanya bisa diperiksa langsung dari kodenya, tidak perlu percaya penjelasan di halaman ini.</p>
-          <div class="kartu-kaki"><span>Python · terminal</span><a href="https://github.com/thor726/Thor-agent">Repositori</a></div>
+          <p>AI agent untuk terminal. Kodenya publik di GitHub.</p>
+          <div class="kartu-kaki"><span>github.com/thor726</span><a href="https://github.com/thor726/Thor-agent">Repositori</a></div>
         </div>
       </article>
     </div>
 
     <article class="baris" data-kelompok="pribadi">
       <div>
-        <p class="label gelap">Pribadi · di belakang login</p>
+        <p class="label gelap">Panel pribadi</p>
         <h3>Thor Cloud</h3>
-        <p>Panel server yang saya buat karena pekerjaan server sebelumnya tersebar di beberapa tempat. Sekarang deploy, log, variabel lingkungan, dan database dikelola dari satu tempat, dari desktop maupun ponsel. Database hanya dijalankan saat dipakai, supaya memori server tidak habis untuk layanan yang menganggur.</p>
-        <p>Tangkapan layarnya sengaja tidak ada di sini. Panelnya pribadi, dan halaman publik bukan tempat memamerkan isi server.</p>
+        <p>Panel Rust untuk deploy project, log, .env, terminal, dan database. Saya pakai dari desktop maupun ponsel untuk mengelola project di server.</p>
         <ul class="chip chip-ungu"><li>Rust</li><li>Linux</li><li>systemd</li></ul>
       </div>
       <div class="jendela terminal kecil">
         <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>thor-cloud</span></div>
-        <pre><code>deploy    log build / log jalan
-database  nyala saat dipakai
-.env      diubah tanpa build ulang
-akses     <span class="t-kuning">login saja</span></code></pre>
+        <pre><code>Ringkasan
+Project
+Database
+Deploy baru
+Pengaturan</code></pre>
       </div>
     </article>
   </div>
@@ -162,40 +148,35 @@ akses     <span class="t-kuning">login saja</span></code></pre>
 <section id="sistem" class="ungu">
   <svg class="gelombang g-atas" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0,50 C240,100 460,4 740,30 C1020,56 1220,98 1440,40 L1440,0 L0,0 Z"/></svg>
   <div class="dalam">
-    <h2 class="terang"><span>#</span> Server dan jaringan <small>· mesin kecil, keputusan harus hemat</small></h2>
+    <h2 class="terang"><span>#</span> Server dan jaringan</h2>
     <div class="sistem-grid">
       <div class="jendela terminal miring">
-        <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>catatan-server.txt</span></div>
-        <pre><code><span class="t-redup"># kalau ada gangguan:</span>
-1. baca log dulu
-2. cek beban dan memori
-3. baru ubah sesuatu
-
-<span class="t-redup"># halaman ini pun cuma HTML,
-# CSS, JS kecil, dan Node.js
-# tanpa dependency</span></code></pre>
+        <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>server</span></div>
+        <pre><code>Arch Linux
+systemd · nginx
+Cloudflare Tunnel
+MikroTik · Tailscale</code></pre>
       </div>
       <div>
-        <p class="besar">Server yang saya pakai sumber dayanya terbatas. Itu memengaruhi hampir semua keputusan: <mark>aplikasi dibuat ringan,</mark> database dimatikan saat tidak dipakai, dan yang tidak perlu jalan tidak dijalankan.</p>
-        <p>Linux menjalankan sebagian besar project di atas. MikroTik mengatur jaringan dan pembagian bandwidth antarlayanan, termasuk supaya satu layanan yang sibuk tidak menyedot jatah yang lain. Alamat internal, topologi, dan data pengguna tidak ditampilkan di sini.</p>
+        <p class="besar">Saya mengelola server Linux dan jaringan MikroTik untuk project di halaman ini.</p>
+        <p>Pekerjaannya meliputi deployment, systemd, nginx, DNS, Cloudflare Tunnel, pemantauan layanan, dan pembagian bandwidth. Thor Cloud menangani deploy, log, .env, dan database dari satu panel.</p>
       </div>
     </div>
 
     <div class="panel-skill">
-      <div><h3>Web</h3><ul><li>TypeScript</li><li>Node.js</li><li>HTML, CSS, JavaScript</li><li>REST API</li></ul></div>
-      <div><h3>Bot dan agent</h3><ul><li>discord.js</li><li>Python</li><li>API LLM</li><li>Webhook pembayaran</li></ul></div>
+      <div><h3>Web</h3><ul><li>TypeScript</li><li>Node.js</li><li>HTML, CSS, JavaScript</li></ul></div>
+      <div><h3>Bot dan agent</h3><ul><li>discord.js</li><li>Python</li><li>Webhook pembayaran</li></ul></div>
       <div><h3>Server</h3><ul><li>Arch Linux</li><li>systemd</li><li>nginx</li><li>Rust</li></ul></div>
       <div><h3>Jaringan</h3><ul><li>MikroTik</li><li>Tailscale</li><li>Cloudflare Tunnel</li><li>DNS</li></ul></div>
     </div>
-    <p class="catatan-kecil">Daftar ini dari yang benar-benar dipakai di project di atas, bukan daftar keinginan.</p>
   </div>
   <svg class="gelombang g-bawah-ungu" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C260,10 480,100 760,76 C1040,52 1240,96 1440,56 L1440,110 L0,110 Z"/></svg>
 </section>
 
 <section id="github" class="bagian">
   <div class="dalam">
-    <h2><span>#</span> GitHub <small>· diambil langsung, bukan tangkapan layar</small></h2>
-    <p class="pengantar">Data di bawah diambil backend halaman ini dari GitHub, lalu disimpan sebentar di cache. Setahun terakhir ada <strong class="total" id="gh-total">data yang sedang diambil</strong>. Hanya yang publik yang tampil.</p>
+    <h2><span>#</span> GitHub</h2>
+    <p class="pengantar">Setahun terakhir: <strong class="total" id="gh-total">data yang sedang diambil</strong>.</p>
     <div class="panel" id="gh-panel">
       <p class="mut" id="gh-status">Mengambil data GitHub...</p>
       <noscript><p>Bagian ini memerlukan JavaScript. Profilnya tetap bisa dibuka di <a href="https://github.com/thor726">github.com/thor726</a>.</p></noscript>
@@ -207,15 +188,13 @@ akses     <span class="t-kuning">login saja</span></code></pre>
 
 <section id="catatan" class="bagian catatan-bagian">
   <div class="dalam sempit">
-    <h2><span>#</span> Catatan <small>· yang terakhir berubah</small></h2>
-    <div class="catatan"><span class="tanggal">14 Des 2026</span>
-    <p>Tampilan halaman ini diganti lagi. Versi sebelumnya terlalu terasa template, jadi susunannya dibuat lebih seperti arsip pribadi: project yang benar-benar jalan, statusnya, dan catatan bertanggal.</p></div>
+    <h2><span>#</span> Catatan</h2>
     <div class="catatan"><span class="tanggal">13 Des 2026</span>
-    <p>Portofolio ini pindah ke me.thoragent.web.id. Konfigurasinya sekarang di .env, supaya alamat situs, username GitHub, dan cache bisa diubah tanpa menyentuh kode. ThorHub LLM juga baru masuk daftar, kemarin sempat ketinggalan.</p></div>
+    <p>Halaman ini pindah ke me.thoragent.web.id dan datanya terhubung ke GitHub.</p></div>
     <div class="catatan"><span class="tanggal">11 Des 2026</span>
-    <p>Thor Cloud mulai dipakai mengelola project di server, termasuk database yang hanya jalan saat dipakai.</p></div>
+    <p>Thor Cloud mulai dipakai untuk deploy, log, .env, dan database project di server.</p></div>
     <div class="catatan"><span class="tanggal">11 Des 2026</span>
-    <p>Dashboard CHRONOS disinkronkan dengan botnya, jadi pengaturan yang tampil di web sesuai dengan yang benar-benar dibaca bot.</p></div>
+    <p>Dashboard CHRONOS disinkronkan dengan botnya.</p></div>
     <p class="sumber">Kode halaman ini ada di <a href="https://github.com/thor726/thor-portfolio">repositori thor-portfolio</a>.</p>
   </div>
 </section>
@@ -226,7 +205,7 @@ akses     <span class="t-kuning">login saja</span></code></pre>
   <svg class="gelombang g-atas" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0,50 C240,100 460,4 740,30 C1020,56 1220,98 1440,40 L1440,0 L0,0 Z"/></svg>
   <div class="dalam">
     <div class="kaki-grid">
-      <p class="kutipan">Mesinnya kecil.<br>Yang jalan di atasnya tidak harus ikut kecil.</p>
+      <p class="kutipan">me.thoragent.web.id</p>
       <ul>
         <li><a href="https://github.com/thor726">GitHub</a></li>
         <li><a href="https://botdc.thormarket.site">CHRONOS</a></li>
@@ -234,10 +213,10 @@ akses     <span class="t-kuning">login saja</span></code></pre>
         <li><a href="https://www.thormarket.site">Thor Market</a></li>
       </ul>
     </div>
-    <p class="hak">thor · web, bot, server, dan jaringan · me.thoragent.web.id</p>
+    <p class="hak">thor</p>
   </div>
 </footer>
 
-<script src="/js/main.js?v=20261214-2" defer></script>
+<script src="/js/main.js?v=20261214-3" defer></script>
 </body>
 </html>
