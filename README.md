@@ -13,12 +13,8 @@ Portofolio thor: project web, bot Discord, ThorHub LLM, Thor Market, Thor Cloud,
       js/main.js        data GitHub, status, dan navigasi aktif
       assets/images/    tangkapan layar publik, favicon, dan gambar OG
     backend/
-      server.js         titik masuk dan rute
-      config.js         konfigurasi dari .env
-      lib/cache.js      cache memori satu pengambilan
-      lib/static.js     file statis, header keamanan, dan 404
-      services/github.js
-      services/status.js
+      Cargo.toml
+      src/main.rs      satu file Rust tanpa crate tambahan
     .env.example
 
 Tanpa framework dan tanpa dependency. Tangkapan layar yang dipakai
@@ -33,13 +29,14 @@ situs live, itu suntikan Cloudflare.
 
 ## Jalankan
 
-Butuh Node 18 atau lebih baru. Tidak ada yang perlu di-install.
+Butuh Rust dan curl sistem. Tidak ada crate tambahan.
 
-    npm start
+    cd backend && cargo build --release && cd ..
+    ./backend/target/release/thor-portfolio
 
 Port bawaan 3000 di 127.0.0.1, bisa diganti lewat environment:
 
-    PORT=8080 HOST=127.0.0.1 npm start
+    PORT=8080 HOST=127.0.0.1 ./backend/target/release/thor-portfolio
 
 Lalu buka `http://localhost:3000` dan cek `http://localhost:3000/health`.
 
@@ -56,9 +53,8 @@ PORT dan HOST diatur Thor Cloud. Restart layanan setelah mengubah konfigurasi.
 
 ## Backend Rust
 
-Yang jalan sekarang backend-rust: satu file Rust tanpa crate tambahan,
-frontend dan .env yang sama, HTTPS keluar lewat curl sistem. Backend
-Node di backend/ sengaja tetap ada buat jalan balik.
+Backend-nya cuma satu: Rust di backend/, satu file tanpa crate tambahan.
+Frontend dan .env yang sama, HTTPS keluar lewat curl sistem.
 
-Build-nya: masuk backend-rust, jalankan cargo build --release.
-Binary-nya di target/release/thor-portfolio, folder target tidak masuk git.
+Binary hasil build ada di backend/target/release/thor-portfolio.
+Folder target tidak masuk git.

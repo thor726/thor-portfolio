@@ -92,14 +92,16 @@ function amatiMuncul(daftar) {
 });
 $$("h2").forEach((el) => el.classList.add("dari-kiri"));
 $$(".kartu").forEach((el, i) => (el.dataset.tunda = i * 110));
-amatiMuncul([
-  ...$$(".hero-teks > *"),
-  $(".hero-kanan"),
-  ...$$(
-    "h2,.unggulan,.bilah-hitam,.kartu,.baris,.sistem-grid,.panel-skill," +
-      ".catatan-kecil,.pengantar,#gh-panel,.catatan,.catatan-teknis,.eksperimen,.tentang-grid,.sumber,footer .dalam",
-  ),
-].filter(Boolean));
+amatiMuncul(
+  [
+    ...$$(".hero-teks > *"),
+    $(".hero-kanan"),
+    ...$$(
+      "h2,.unggulan,.bilah-hitam,.kartu,.baris,.sistem-grid,.panel-skill," +
+        ".catatan-kecil,.pengantar,#gh-panel,.catatan,.catatan-teknis,.eksperimen,.tentang-grid,.sumber,footer .dalam",
+    ),
+  ].filter(Boolean),
+);
 
 // --- saringan project di bilah hitam ---
 $$("[data-saring]").forEach((tombol) =>
@@ -112,10 +114,9 @@ $$("[data-saring]").forEach((tombol) =>
       el.hidden = mau !== "semua" && el.dataset.kelompok !== mau;
       if (!el.hidden) el.classList.add("tampil", "beres");
     });
-    $(".grid-kartu").hidden = mau === "pribadi";
     $(".bilah-hitam").classList.toggle("sendiri", mau === "pribadi");
     $("#label-saring").textContent =
-      mau === "pribadi" ? "Project pribadi" : "botdc.thormarket.site";
+      mau === "pribadi" ? "Project pribadi" : "llm.thormarket.site";
   }),
 );
 
@@ -161,7 +162,7 @@ fetch("/api/status")
   .catch(() => {});
 
 function grafik(days) {
-  const warna = [0,1,2,3,4].map((i)=>`var(--gh${i})`);
+  const warna = [0, 1, 2, 3, 4].map((i) => `var(--gh${i})`);
   const awal = new Date(days[0].d + "T00:00:00Z");
   awal.setUTCDate(awal.getUTCDate() - awal.getUTCDay());
   const sel = 13,
@@ -201,7 +202,8 @@ fetch("/api/github")
     $("#gh-panel").innerHTML =
       `<p class="sr">Grafik kontribusi GitHub setahun terakhir, total ${d.total} kontribusi.</p>
 <div class="graph">${grafik(d.days)}</div>
-<div class="legend"><span>Sedikit</span>${[0, 1, 2, 3, 4].map((i) => `var(--gh${i})`)
+<div class="legend"><span>Sedikit</span>${[0, 1, 2, 3, 4]
+        .map((i) => `var(--gh${i})`)
         .map((c) => `<i style="background:${c}"></i>`)
         .join("")}<span>Banyak</span>
 <span style="margin-left:auto">${aktif} hari dengan kontribusi · data diambil ${kapan(d.fetchedAt)}</span></div>`;
@@ -218,14 +220,13 @@ fetch("/api/github")
       )
       .join("")}</div>`;
     if (d.activity.length)
-      $("#gh-activity").innerHTML =
-        `<h3 class="mid">Aktivitas terakhir</h3>
+      $("#gh-activity").innerHTML = `<h3 class="mid">Aktivitas terakhir</h3>
 <div class="panel" style="margin-top:18px"><ul class="acts">${d.activity
-          .map(
-            (e) =>
-              `<li><span><strong>${esc(e.kind)}</strong> / ${esc(e.repo)}</span><time datetime="${esc(e.at)}">${kapan(e.at)}</time></li>`,
-          )
-          .join("")}</ul></div>`;
+        .map(
+          (e) =>
+            `<li><span><strong>${esc(e.kind)}</strong> / ${esc(e.repo)}</span><time datetime="${esc(e.at)}">${kapan(e.at)}</time></li>`,
+        )
+        .join("")}</ul></div>`;
     amatiMuncul($$("#gh-repos > *, #gh-activity > *"));
   })
   .catch(() => {

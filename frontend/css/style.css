@@ -128,7 +128,7 @@ h2.terang{color:#fff} h2.terang span{color:var(--kuning)} h2.terang small{color:
 .bilah-hitam span:first-child{margin-right:auto}
 
 
-.grid-kartu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-kartu{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .kartu{position:relative;border-radius:8px;overflow:hidden;background:var(--terminal);color:#fff;
   min-height:430px;display:flex;flex-direction:column;box-shadow:0 14px 30px rgba(46,16,101,.18)}
 .kartu>img{width:100%;height:208px;object-fit:cover;object-position:top;border-bottom:3px solid var(--ungu)}
@@ -210,7 +210,6 @@ footer ul a:hover{color:var(--ungu)}
   .hero-grid{grid-template-columns:1fr;gap:44px;padding:44px 0 110px}
   .hero-kanan{max-width:520px}
   .grid-kartu{grid-template-columns:repeat(2,1fr)}
-  .kartu-kode{grid-column:span 2;min-height:0}
   .panel-skill{grid-template-columns:repeat(2,1fr)}
   .sistem-grid,.baris{grid-template-columns:1fr;gap:36px}
   .sistem-grid .terminal,.baris .terminal{max-width:520px}

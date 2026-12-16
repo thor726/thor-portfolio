@@ -22,7 +22,7 @@
 <link rel="alternate" type="application/atom+xml" title="Catatan thor" href="/feed.xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <script src="/js/tema.js?v=20261214-2"></script>
-<link rel="stylesheet" href="/css/style.css?v=20261214-6">
+<link rel="stylesheet" href="/css/style.css?v=20261216">
 </head>
 <body>
 <div class="muat" id="muat" aria-hidden="true">
@@ -54,7 +54,7 @@
   <div class="dalam hero-grid">
     <div class="hero-teks">
       <h1>Halo, saya thor.</h1>
-      <p class="peran">Saya membuat CHRONOS, ThorHub LLM, Thor Market, Thor Agent, dan Thor Cloud.</p>
+      <p class="peran">Saya membuat ThorHub LLM, CHRONOS, Thor Market, Thor Agent, dan Thor Cloud.</p>
       <p>Server Linux dan jaringan MikroTik untuk project-project itu saya kelola sendiri. Alamat publiknya ada di bawah.</p>
       <div class="tombol">
         <a class="utama" href="#project">Lihat project</a>
@@ -66,8 +66,8 @@
       <div class="jendela terminal">
         <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>status layanan</span></div>
         <ul class="cek-terminal">
-          <li><i class="dot" data-dot="chronos"></i>botdc.thormarket.site <span data-ringkas="chronos">dicek…</span></li>
-          <li><i class="dot" data-dot="llm"></i>llm.thormarket.site <span data-ringkas="llm">dicek…</span></li>
+          <li><i class="dot" data-dot="llm"></i>llm.thormarket.site <span data-ringkas="llm">dicek...</span></li>
+          <li><i class="dot" data-dot="chronos"></i>botdc.thormarket.site <span data-ringkas="chronos">dicek...</span></li>
           <li><i class="dot" data-dot="market"></i>www.thormarket.site <span data-ringkas="market">dicek…</span></li>
         </ul>
       </div>
@@ -82,7 +82,7 @@
     <div class="tentang-grid">
       <div>
         <p class="besar gelap-teks">Saya thor. Saya membuat aplikasi web dan bot Discord, lalu menjalankan sendiri server di baliknya.</p>
-        <p>Project di halaman ini saya kerjakan dari kode sampai deployment: dashboard CHRONOS, layanan token AI, toko digital, AI agent untuk terminal, dan panel server Thor Cloud. Di luar kode, saya mengelola Linux dan jaringan MikroTik yang dipakai project-project itu.</p>
+        <p>Project di halaman ini saya kerjakan dari kode sampai deployment: layanan token AI ThorHub, dashboard CHRONOS, toko digital, AI agent untuk terminal, dan panel server Thor Cloud. Di luar kode, saya mengelola Linux dan jaringan MikroTik yang dipakai project-project itu.</p>
         <p>Kontak publik saya lewat GitHub: <a href="https://github.com/thor726">github.com/thor726</a>.</p>
       </div>
       <ul class="kerja">
@@ -98,30 +98,30 @@
 
 <section id="project" class="bagian">
   <div class="dalam">
-    <h2><span>#</span> Project</h2>
+        <h2><span>#</span> Project</h2>
 
-    <article class="unggulan" data-kelompok="publik">
+        <article class="unggulan" data-kelompok="publik">
       <div class="unggulan-teks">
-        <h3>CHRONOS</h3>
-        <p>Bot Discord untuk tiket, verifikasi, pengumuman, self roles, giveaway, dan polling. Pengaturannya lewat dashboard web, termasuk dari ponsel.</p>
-        <p>Dashboard TypeScript-nya disinkronkan dengan bot pada 11 Desember 2026. Konfigurasi tiap server Discord terpisah.</p>
-        <ul class="chip"><li>discord.js</li><li>TypeScript</li><li>Node.js</li></ul>
-        <p class="cek" data-cek="chronos"></p>
-        <a class="tombol-gelap" href="https://botdc.thormarket.site">Buka dashboard</a>
+        <p class="label">Project utama</p>
+        <h3>ThorHub LLM</h3>
+        <p>Layanan token AI dengan satu endpoint yang kompatibel dengan OpenAI. Modelnya dipilih dari katalog yang statusnya live, bayar QRIS, lalu API key-nya langsung aktif.</p>
+        <p>Paket mulai Rp5.000, 100 juta token Rp40.000, masa aktif 25 hari. Kuota, pemakaian per model, dan top-up diatur dari portal member.</p>
+        <ul class="chip"><li>Node.js</li><li>SQLite</li><li>QRIS</li></ul>
+        <p class="cek" data-cek="llm"></p>
+        <a class="tombol-gelap" href="https://llm.thormarket.site">Buka ThorHub</a>
         <details class="rincian">
-          <summary>Rincian CHRONOS</summary>
-          <p>Masalahnya sederhana: mengatur bot dari perintah chat itu lambat, apalagi dari ponsel. Jadi botnya saya pasangkan dashboard web. Admin masuk dengan akun Discord dan hanya melihat server yang ia kelola.</p>
-          <p>Di dashboard ada tiket dengan transkrip, verifikasi, moderasi dan AutoMod, pengumuman, self roles, giveaway, polling, embed builder, leveling, dan statistik server. Member dan channel dipilih dari daftar, tidak perlu menyalin ID.</p>
-          <p>Botnya discord.js di Node.js, dashboard-nya TypeScript. Keduanya bicara lewat API bot, dan pengaturan tiap server Discord terpisah.</p>
-          <img src="/assets/images/chronos-modul.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Daftar modul CHRONOS di halaman publiknya: moderasi, tiket, leveling, giveaway, otomasi, dan kontrol per server">
+          <summary>Rincian ThorHub LLM</summary>
+          <p>Awalnya karena tiap aplikasi AI minta akun dan key sendiri-sendiri. ThorHub membuat satu endpoint yang kompatibel dengan OpenAI, jadi SDK yang sudah dipakai tinggal diarahkan ke sini dan modelnya dipilih dari katalog.</p>
+          <p>Pembeli dapat key induk untuk masuk portal dan menampung kuota, plus sampai lima key tambahan untuk aplikasi yang menumpang kuota yang sama. Top-up masuk ke key induk, pemakaian bisa dipantau per model, dan waktu di situs mengikuti zona perangkat pembeli.</p>
+          <p>Backend-nya Node.js dengan SQLite. Dokumentasi dan katalog modelnya terbuka di situs yang sama.</p>
         </details>
       </div>
       <figure>
-        <img src="/assets/images/chronos.jpg?v=20261213-2" width="1280" height="1165" alt="Tangkapan layar halaman publik CHRONOS, termasuk daftar modul botnya">
+        <img src="/assets/images/llm.jpg?v=20261213" width="1280" height="788" alt="Tangkapan layar beranda ThorHub, layanan token AI">
       </figure>
     </article>
     <div class="bilah-hitam">
-      <span id="label-saring">botdc.thormarket.site</span>
+      <span id="label-saring">llm.thormarket.site</span>
       <div class="tab" role="group" aria-label="Saring project">
         <button type="button" data-saring="semua" aria-pressed="true">Semua</button>
         <button type="button" data-saring="publik" aria-pressed="false">Publik</button>
@@ -131,19 +131,20 @@
 
     <div class="grid-kartu">
       <article class="kartu" data-kelompok="publik">
-        <img src="/assets/images/llm.jpg?v=20261213" width="1280" height="788" loading="lazy" decoding="async" alt="Tangkapan layar beranda ThorHub, layanan token AI">
+        <img src="/assets/images/chronos.jpg?v=20261213-2" width="1280" height="1165" loading="lazy" decoding="async" alt="Tangkapan layar halaman publik CHRONOS, termasuk daftar modul botnya">
         <div class="kartu-isi">
-          <h3>ThorHub LLM</h3>
-          <p>Endpoint token AI yang kompatibel dengan OpenAI. Pembayaran QRIS, API key, kuota, masa aktif, dan top-up dikelola dari situsnya.</p>
-          <ul class="chip"><li>Node.js</li><li>SQLite</li><li>QRIS</li></ul>
-          <p class="cek" data-cek="llm"></p>
+          <h3>CHRONOS</h3>
+          <p>Bot Discord untuk tiket, verifikasi, pengumuman, self roles, giveaway, dan polling. Pengaturannya lewat dashboard web, termasuk dari ponsel.</p>
+          <ul class="chip"><li>discord.js</li><li>Node.js</li><li>Rust</li></ul>
+          <p class="cek" data-cek="chronos"></p>
           <details class="rincian">
-            <summary>Rincian ThorHub LLM</summary>
-            <p>Awalnya karena tiap aplikasi AI minta akun dan key sendiri-sendiri. ThorHub membuat satu endpoint yang kompatibel dengan OpenAI, jadi SDK yang sudah dipakai tinggal diarahkan ke sini dan modelnya dipilih dari katalog.</p>
-            <p>Pembeli memilih paket token, membayar QRIS, lalu API key-nya aktif otomatis. Tiap key punya kuota dan masa aktif sendiri, pemakaiannya bisa dipantau di portal member, dan top-up masuk ke key yang sama. Waktu di situs mengikuti zona perangkat pembeli.</p>
-            <p>Backend-nya Node.js dengan SQLite. Dokumentasi dan katalog modelnya terbuka di situs yang sama.</p>
+            <summary>Rincian CHRONOS</summary>
+            <p>Masalahnya sederhana: mengatur bot dari perintah chat itu lambat, apalagi dari ponsel. Jadi botnya saya pasangkan dashboard web. Admin masuk dengan akun Discord dan hanya melihat server yang ia kelola.</p>
+            <p>Di dashboard ada tiket dengan transkrip, verifikasi, moderasi dan AutoMod, pengumuman, self roles, giveaway, polling, embed builder, leveling, dan statistik server. Member dan channel dipilih dari daftar, tidak perlu menyalin ID.</p>
+            <p>Botnya discord.js di Node.js. Backend dashboard-nya Rust, tampilannya TypeScript dan JavaScript di browser. Keduanya bicara lewat API bot, dan konfigurasi tiap server Discord terpisah.</p>
+            <img src="/assets/images/chronos-modul.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Daftar modul CHRONOS di halaman publiknya: moderasi, tiket, leveling, giveaway, otomasi, dan kontrol per server">
           </details>
-          <div class="kartu-kaki"><span>llm.thormarket.site</span><a href="https://llm.thormarket.site">Buka</a></div>
+          <div class="kartu-kaki"><span>botdc.thormarket.site</span><a href="https://botdc.thormarket.site">Buka</a></div>
         </div>
       </article>
 
@@ -181,30 +182,28 @@
           <div class="kartu-kaki"><span>github.com/thor726</span><a href="https://github.com/thor726/Thor-agent">Repositori</a></div>
         </div>
       </article>
-    </div>
 
-    <article class="baris" data-kelompok="pribadi">
-      <div>
-        <p class="label gelap">Panel pribadi</p>
-        <h3>Thor Cloud</h3>
-        <p>Panel Rust untuk mengelola project di server dari desktop maupun ponsel: deploy, log, .env, terminal, database, dan domain dalam satu tempat.</p>
-        <ul class="chip chip-ungu"><li>Rust</li><li>Linux</li><li>systemd</li></ul>
-        <details class="rincian terang-rincian">
-          <summary>Rincian Thor Cloud</summary>
-          <p>Saya buat supaya deploy project tidak perlu SSH setiap kali. Dari panel ini saya deploy situs statis dan aplikasi Node, Python, PHP, Go, Rust, Ruby, atau Java, dari GitHub maupun berkas ZIP.</p>
-          <p>Tiap project punya tab log build dan log jalan, editor kode, .env, terminal, data, dan pengaturan. Database-nya bisa SQLite, PostgreSQL, MariaDB, atau Redis, lengkap dengan backup dan pulihkan. Subdomain juga ditambah dari panel yang sama.</p>
-          <p>Portofolio ini salah satu project yang jalan lewat Thor Cloud.</p>
-        </details>
-      </div>
-      <div class="jendela terminal kecil">
+      <article class="kartu kartu-kode" data-kelompok="pribadi">
         <div class="bilah"><i class="b-hijau"></i><i class="b-kuning"></i><i class="b-merah"></i><span>thor-cloud</span></div>
         <pre><code>Ringkasan
 Project
 Database
 Deploy baru
 Pengaturan</code></pre>
-      </div>
-    </article>
+        <div class="kartu-isi polos">
+          <h3>Thor Cloud</h3>
+          <p>Panel Rust untuk mengelola project di server dari desktop maupun ponsel: deploy, log, .env, terminal, database, dan domain dalam satu tempat.</p>
+          <ul class="chip"><li>Rust</li><li>Linux</li><li>systemd</li></ul>
+          <details class="rincian">
+            <summary>Rincian Thor Cloud</summary>
+            <p>Saya buat supaya deploy project tidak perlu SSH setiap kali. Dari panel ini saya deploy situs statis dan aplikasi Node, Python, PHP, Go, Rust, Ruby, atau Java, dari GitHub maupun berkas ZIP.</p>
+            <p>Tiap project punya tab log build dan log jalan, editor kode, .env, terminal, data, dan pengaturan. Database-nya bisa SQLite, PostgreSQL, MariaDB, atau Redis, lengkap dengan backup dan pulihkan. Subdomain juga ditambah dari panel yang sama.</p>
+            <p>Portofolio ini salah satu project yang jalan lewat Thor Cloud.</p>
+          </details>
+          <div class="kartu-kaki"><span>Panel pribadi</span></div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -255,7 +254,7 @@ MikroTik · Tailscale</code></pre>
     <div class="eksperimen-grid">
       <article class="eksperimen">
         <h3>Halaman ini</h3>
-        <p>Frontend HTML, CSS, dan JavaScript dengan backend Node.js, di-deploy lewat Thor Cloud. Grafik GitHub dan status layanan diambil backend sendiri, tema terang-gelapnya tersimpan di perangkat, dan kodenya terbuka.</p>
+        <p>Frontend HTML, CSS, dan JavaScript dengan backend Rust, di-deploy lewat Thor Cloud. Grafik GitHub dan status layanan diambil backend sendiri, tema terang-gelapnya tersimpan di perangkat, dan kodenya terbuka.</p>
         <a href="https://github.com/thor726/thor-portfolio">Repositori thor-portfolio</a>
       </article>
       <article class="eksperimen">
@@ -273,7 +272,7 @@ MikroTik · Tailscale</code></pre>
     <article class="catatan-teknis">
       <span class="tanggal">14 Des 2026</span>
       <h3>GitHub di halaman ini diambil backend, bukan widget</h3>
-      <p>Grafik kontribusi di atas tidak memakai widget pihak ketiga. Backend Node.js halaman ini mengambil data publik thor726 dari GitHub, merapikannya, menyimpannya di cache lima menit, lalu mengirimnya ke frontend untuk digambar jadi grafik. Tanpa token, dan yang tampil hanya data publik: kontribusi, repositori publik, dan aktivitas terakhir. Kalau GitHub sedang tidak bisa diambil, halaman tetap jalan dan tautan profilnya tetap ada.</p>
+            <p>Grafik kontribusi di atas tidak memakai widget pihak ketiga. Backend Rust halaman ini mengambil data publik thor726 dari GitHub, merapikannya, menyimpannya di cache lima menit, lalu mengirimnya ke frontend untuk digambar jadi grafik. Tanpa token, dan yang tampil hanya data publik: kontribusi, repositori publik, dan aktivitas terakhir. Kalau GitHub sedang tidak bisa diambil, halaman tetap jalan dan tautan profilnya tetap ada.</p>
     </article>
     <article class="catatan-teknis">
       <span class="tanggal">14 Des 2026</span>
@@ -304,8 +303,8 @@ MikroTik · Tailscale</code></pre>
       <p class="kutipan">me.thoragent.web.id</p>
       <ul>
         <li><a href="https://github.com/thor726">GitHub</a></li>
-        <li><a href="https://botdc.thormarket.site">CHRONOS</a></li>
         <li><a href="https://llm.thormarket.site">ThorHub LLM</a></li>
+        <li><a href="https://botdc.thormarket.site">CHRONOS</a></li>
         <li><a href="https://www.thormarket.site">Thor Market</a></li>
         <li><a href="https://github.com/thor726/Thor-agent">Thor Agent</a></li>
         <li><a href="/feed.xml">Feed catatan</a></li>
@@ -315,6 +314,6 @@ MikroTik · Tailscale</code></pre>
   </div>
 </footer>
 
-<script src="/js/main.js?v=20261214-5" defer></script>
+<script src="/js/main.js?v=20261216" defer></script>
 </body>
 </html>
