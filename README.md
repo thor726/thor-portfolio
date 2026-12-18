@@ -2,6 +2,8 @@
 
 Portofolio thor: project web, bot Discord, ThorHub LLM, Thor Market, Thor Cloud, dan GitHub.
 
+**Live:** https://me.thoragent.web.id
+
 ## Struktur
 
     frontend/
