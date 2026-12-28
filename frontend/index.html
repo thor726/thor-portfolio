@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>thor | Web, Server, dan Jaringan</title>
-<meta name="description" content="Portofolio thor: aplikasi web, bot Discord, layanan token AI, AI agent, panel server, Linux, dan jaringan MikroTik.">
+<meta name="description" content="Portofolio thor: ThorHub LLM dan Thor Agent sebagai project utama, didukung CHRONOS, Thor Market, Thor Cloud, server Linux, dan jaringan MikroTik.">
 <link rel="canonical" href="https://me.thoragent.web.id/">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#5b21b6">
 <meta property="og:type" content="website">
 <meta property="og:title" content="thor | Web, Server, dan Jaringan">
-<meta property="og:description" content="Project web, bot Discord, layanan token AI, toko digital, dan AI agent, beserta server Linux dan jaringan MikroTik yang saya kelola.">
+<meta property="og:description" content="ThorHub LLM dan Thor Agent adalah project utama thor, didukung CHRONOS, Thor Market, Thor Cloud, server Linux, dan jaringan MikroTik.">
 <meta property="og:url" content="https://me.thoragent.web.id/">
 <meta property="og:image" content="https://me.thoragent.web.id/assets/images/og.png?v=20261214">
 <meta property="og:site_name" content="thor">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="thor | Web, Server, dan Jaringan">
-<meta name="twitter:description" content="Project web, bot Discord, layanan token AI, toko digital, dan AI agent, beserta server Linux dan jaringan MikroTik yang saya kelola.">
+<meta name="twitter:description" content="ThorHub LLM dan Thor Agent adalah project utama thor, didukung CHRONOS, Thor Market, Thor Cloud, server Linux, dan jaringan MikroTik.">
 <meta name="twitter:image" content="https://me.thoragent.web.id/assets/images/og.png?v=20261214">
 <link rel="alternate" type="application/atom+xml" title="Catatan thor" href="/feed.xml">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -54,8 +54,8 @@
   <div class="dalam hero-grid">
     <div class="hero-teks">
       <h1>Halo, saya thor.</h1>
-      <p class="peran">Saya membuat ThorHub LLM, CHRONOS, Thor Market, Thor Agent, dan Thor Cloud.</p>
-      <p>Server Linux dan jaringan MikroTik untuk project-project itu saya kelola sendiri. Alamat publiknya ada di bawah.</p>
+      <p class="peran">Project utama saya ThorHub LLM dan Thor Agent.</p>
+      <p>CHRONOS, Thor Market, dan Thor Cloud mendukung keduanya. Server Linux dan jaringan MikroTik untuk project-project itu saya kelola sendiri.</p>
       <div class="tombol">
         <a class="utama" href="#project">Lihat project</a>
         <a class="kedua" href="https://github.com/thor726">github.com/thor726</a>
@@ -82,13 +82,13 @@
     <div class="tentang-grid">
       <div>
         <p class="besar gelap-teks">Saya thor. Saya membuat aplikasi web dan bot Discord, lalu menjalankan sendiri server di baliknya.</p>
-        <p>Project di halaman ini saya kerjakan dari kode sampai deployment: layanan token AI ThorHub, dashboard CHRONOS, toko digital, AI agent untuk terminal, dan panel server Thor Cloud. Di luar kode, saya mengelola Linux dan jaringan MikroTik yang dipakai project-project itu.</p>
+        <p>Project utama saya ThorHub, layanan kredit AI, dan Thor Agent, AI agent untuk terminal. Project pendukungnya dashboard CHRONOS, toko digital Thor Market, dan panel server Thor Cloud. Semuanya saya kerjakan dari kode sampai deployment, termasuk Linux dan jaringan MikroTik di baliknya.</p>
         <p>Kontak publik saya lewat GitHub: <a href="https://github.com/thor726">github.com/thor726</a>.</p>
       </div>
       <ul class="kerja">
         <li>Aplikasi web dan dashboard</li>
         <li>Bot Discord</li>
-        <li>AI agent dan layanan token AI</li>
+        <li>AI agent dan layanan kredit AI</li>
         <li>Panel dan deployment server</li>
         <li>Linux dan MikroTik</li>
       </ul>
@@ -98,26 +98,26 @@
 
 <section id="project" class="bagian">
   <div class="dalam">
-        <h2><span>#</span> Project</h2>
+    <h2><span>#</span> Project</h2>
 
-        <article class="unggulan" data-kelompok="publik">
+    <article class="unggulan" data-kelompok="publik">
       <div class="unggulan-teks">
         <p class="label">Project utama</p>
         <h3>ThorHub LLM</h3>
-        <p>Layanan token AI dengan satu endpoint yang kompatibel dengan OpenAI. Modelnya dipilih dari katalog yang statusnya live, bayar QRIS, lalu API key-nya langsung aktif.</p>
-        <p>Paket mulai Rp5.000, 100 juta token Rp40.000, masa aktif 25 hari. Kuota, pemakaian per model, dan top-up diatur dari portal member.</p>
-        <ul class="chip"><li>Node.js</li><li>SQLite</li><li>QRIS</li></ul>
+        <p>Layanan kredit AI dengan endpoint yang kompatibel dengan OpenAI dan Anthropic. Model teks dan vision dipilih dari katalog yang statusnya live, bayar QRIS, lalu kreditnya masuk ke akun.</p>
+        <p>Paket mulai Rp5.000, 100 juta kredit Rp40.000, masa aktif 25 hari. Kredit, pemakaian per model, dan top up diatur dari portal member.</p>
+        <ul class="chip"><li>Rust</li><li>Axum</li><li>SQLite</li><li>QRIS</li></ul>
         <p class="cek" data-cek="llm"></p>
         <a class="tombol-gelap" href="https://llm.thormarket.site">Buka ThorHub</a>
         <details class="rincian">
           <summary>Rincian ThorHub LLM</summary>
           <p>Awalnya karena tiap aplikasi AI minta akun dan key sendiri-sendiri. ThorHub membuat satu endpoint yang kompatibel dengan OpenAI, jadi SDK yang sudah dipakai tinggal diarahkan ke sini dan modelnya dipilih dari katalog.</p>
-          <p>Pembeli dapat key induk untuk masuk portal dan menampung kuota, plus sampai lima key tambahan untuk aplikasi yang menumpang kuota yang sama. Top-up masuk ke key induk, pemakaian bisa dipantau per model, dan waktu di situs mengikuti zona perangkat pembeli.</p>
-          <p>Backend-nya Node.js dengan SQLite. Dokumentasi dan katalog modelnya terbuka di situs yang sama.</p>
+          <p>Akun member adalah kantong kreditnya. Dari portal, member membuat sampai lima API key, top up kredit, mencoba model di Playground, dan menghubungkan aplikasi seperti Thor Agent. Pemakaian bisa dipantau per model.</p>
+          <p>Backend-nya Rust dengan Axum dan SQLite. Dokumentasi, katalog model teks dan vision, dan tab Daftar Model terbuka di situs yang sama.</p>
         </details>
       </div>
       <figure>
-        <img src="/assets/images/llm.png?v=20261216" width="900" height="880" alt="Tangkapan layar beranda ThorHub, layanan token AI">
+        <img src="/assets/images/llm.png?v=20261216" width="900" height="880" alt="Tangkapan layar beranda ThorHub, layanan kredit AI">
       </figure>
     </article>
     <div class="bilah-hitam">
@@ -170,6 +170,7 @@
 <span class="t-ungu">$</span> thor model
 <span class="t-ungu">$</span> thor tools</code></pre>
         <div class="kartu-isi polos">
+          <p class="label">Project utama</p>
           <h3>Thor Agent</h3>
           <p>AI agent yang jalan di terminal. Modelnya bisa diganti tanpa ubah kode, ada memori dan skills, jadwal otomasi, subagent, dan gateway ke Discord dan Telegram.</p>
           <ul class="chip"><li>Python</li><li>CLI</li><li>MIT</li></ul>
@@ -226,7 +227,7 @@ MikroTik · Tailscale</code></pre>
     </div>
 
     <div class="panel-skill">
-      <div><h3>Web</h3><ul><li>TypeScript</li><li>Node.js</li><li>HTML, CSS, JavaScript</li><li>SQLite</li></ul></div>
+      <div><h3>Web</h3><ul><li>Rust dan Axum</li><li>TypeScript</li><li>HTML, CSS, JavaScript</li><li>SQLite</li></ul></div>
       <div><h3>Bot dan agent</h3><ul><li>discord.js</li><li>Python</li><li>Webhook pembayaran</li></ul></div>
       <div><h3>Server</h3><ul><li>Arch Linux</li><li>systemd</li><li>nginx</li><li>Rust</li><li>Git dan GitHub</li></ul></div>
       <div><h3>Jaringan</h3><ul><li>MikroTik</li><li>Tailscale</li><li>Cloudflare Tunnel</li><li>DNS</li></ul></div>
@@ -272,7 +273,7 @@ MikroTik · Tailscale</code></pre>
     <article class="catatan-teknis">
       <span class="tanggal">14 Des 2026</span>
       <h3>GitHub di halaman ini diambil backend, bukan widget</h3>
-            <p>Grafik kontribusi di atas tidak memakai widget pihak ketiga. Backend Rust halaman ini mengambil data publik thor726 dari GitHub, merapikannya, menyimpannya di cache lima menit, lalu mengirimnya ke frontend untuk digambar jadi grafik. Tanpa token, dan yang tampil hanya data publik: kontribusi, repositori publik, dan aktivitas terakhir. Kalau GitHub sedang tidak bisa diambil, halaman tetap jalan dan tautan profilnya tetap ada.</p>
+      <p>Grafik kontribusi di atas tidak memakai widget pihak ketiga. Backend Rust halaman ini mengambil data publik thor726 dari GitHub, merapikannya, menyimpannya di cache lima menit, lalu mengirimnya ke frontend untuk digambar jadi grafik. Tanpa token, dan yang tampil hanya data publik: kontribusi, repositori publik, dan aktivitas terakhir. Kalau GitHub sedang tidak bisa diambil, halaman tetap jalan dan tautan profilnya tetap ada.</p>
     </article>
     <article class="catatan-teknis">
       <span class="tanggal">14 Des 2026</span>
@@ -282,7 +283,7 @@ MikroTik · Tailscale</code></pre>
     <article class="catatan-teknis">
       <span class="tanggal">11 Des 2026</span>
       <h3>Pembayaran QRIS tanpa menunggu admin</h3>
-      <p>Di Thor Market dan ThorHub LLM, pembayaran QRIS yang masuk dicocokkan otomatis dengan pesanannya. Begitu cocok, pesanan ditandai selesai dan API key ThorHub langsung aktif. Admin tidak perlu memeriksa bukti transfer satu-satu, dan pembeli tidak menunggu jam kerja.</p>
+      <p>Di Thor Market dan ThorHub LLM, pembayaran QRIS yang masuk dicocokkan otomatis dengan pesanannya. Begitu cocok, pesanan ditandai selesai dan kredit ThorHub masuk ke akun member. Admin tidak perlu memeriksa bukti transfer satu-satu, dan pembeli tidak menunggu jam kerja.</p>
     </article>
     <div class="catatan"><span class="tanggal">13 Des 2026</span>
     <p>Halaman ini pindah ke me.thoragent.web.id dan datanya terhubung ke GitHub.</p></div>

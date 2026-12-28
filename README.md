@@ -1,6 +1,6 @@
 # thor-portfolio
 
-Portofolio thor: project web, bot Discord, ThorHub LLM, Thor Market, Thor Cloud, dan GitHub.
+Portofolio thor: ThorHub LLM dan Thor Agent sebagai project utama, didukung CHRONOS, Thor Market, Thor Cloud, dan GitHub.
 
 **Live:** https://me.thoragent.web.id
 
@@ -11,8 +11,11 @@ Portofolio thor: project web, bot Discord, ThorHub LLM, Thor Market, Thor Cloud,
       404.html          halaman tidak ditemukan
       robots.txt
       sitemap.xml
+      manifest.webmanifest
+      feed.xml          catatan
       css/style.css     semua tampilan
       js/main.js        data GitHub, status, dan navigasi aktif
+      js/tema.js        tema terang dan gelap
       assets/images/    tangkapan layar publik, favicon, dan gambar OG
     backend/
       Cargo.toml
